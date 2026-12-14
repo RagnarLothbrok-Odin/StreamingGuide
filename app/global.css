@@ -174,3 +174,29 @@ article .prose :where(h1, h2, h3, h4) {
 .app-comparison :is(th, td):nth-child(2) {
   background: var(--color-fd-accent);
 }
+
+.sidebar-socials {
+  display: flex;
+  gap: 0.125rem;
+  align-self: flex-start;
+  padding: 0.125rem;
+  color: var(--color-fd-muted-foreground);
+  background: var(--color-fd-secondary);
+  border: 1px solid var(--color-fd-border);
+  border-radius: 0.5rem;
+}
+.sidebar-socials a[title] {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.375rem;
+}
+.sidebar-socials a:hover {
+  color: var(--color-fd-foreground);
+  background: var(--color-fd-accent);
+}
+.sidebar-socials svg {
+  width: 1rem;
+  height: 1rem;
+}

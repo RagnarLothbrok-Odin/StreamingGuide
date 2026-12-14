@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { AskLayout } from './ask-layout';
 import './docs.css';
 import type { ReactNode } from 'react';
+import { cloneElement, isValidElement } from 'react';
 import { DiscordIcon, discordInvite } from '@/components/discord-icon';
 import { layoutOptions, tree } from '@/lib/navigation';
 
@@ -36,7 +37,8 @@ export default function GuideLayout({ children }: { children: ReactNode }) {
                                 target="_blank"
                                 title="GitHub"
                             >
-                                {github.icon}
+                                {isValidElement<{ height: number; width: number }>(github.icon) &&
+                                    cloneElement(github.icon, { height: 16, width: 16 })}
                             </a>
                         )}
                         <a
