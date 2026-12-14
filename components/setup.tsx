@@ -3,7 +3,7 @@
 import { BookMarked, Layers, Monitor, Play } from 'lucide-react';
 import Link from 'next/link';
 import type { ChangeEvent } from 'react';
-import { useCallback, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import './setup.css';
 
 const devices = [
@@ -122,5 +122,47 @@ export function BuildSetup() {
                     : 'The default AIOStreams preset requires debrid or Usenet.'}
             </p>
         </div>
+    );
+}
+
+const presets = [
+    {
+        id: 'recommended',
+        name: 'Streaming Guide',
+        label: 'Recommended',
+        detail: 'Ranks by resolution and quality. Keeps more release variants for debrid and Usenet.',
+        requirement: 'Cached results only',
+    },
+    {
+        id: 'power-user',
+        name: 'Complete SEL',
+        label: 'Power user',
+        detail: 'Favours high-quality releases with stricter rules. May hide files your device plays well.',
+        requirement: 'TMDB and TVDB required',
+    },
+];
+
+export function PresetPicker() {
+    const [active, setActive] = useState('recommended');
+    useEffect(() => {
+        function syncPreset() {
+            setActive(location.hash === '#power-user' ? 'power-user' : 'recommended');
+        }
+        syncPreset();
+        window.addEventListener('hashchange', syncPreset);
+        return () => window.removeEventListener('hashchange', syncPreset);
+    }, []);
+    return (
+        <nav aria-label="AIOStreams presets" className="not-prose preset-picker">
+            {presets.map(({ id, name, label, detail, requirement }) => (
+                <a aria-current={active === id ? 'location' : undefined} href={`#${id}`} key={id}>
+                    <small>{label}</small>
+                    <strong>{name}</strong>
+                    <span>{detail}</span>
+                    <small>{requirement}</small>
+                    <b>Import instructions ↓</b>
+                </a>
+            ))}
+        </nav>
     );
 }

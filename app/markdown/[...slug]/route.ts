@@ -25,7 +25,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ slu
             (_, title) => `**${title ?? 'Note'}**`
         )
         .replace(
-            /^(?:<BuildSetup \/>|<\/Callout>|<div className="app-comparison">|<\/div>)\n/gmu,
+            /^(?:<(?:BuildSetup|PresetPicker) \/>|<\/Callout>|<div className="app-comparison">|<\/div>)\n/gmu,
             ''
         )
         .replace(/\]\((?<link>[/#][^)]*)\)/gu, (_, link) => `](${new URL(link, url).href})`);

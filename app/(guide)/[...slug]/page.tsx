@@ -3,7 +3,7 @@ import defaultMdxComponents from 'fumadocs-ui/mdx';
 import { DocsBody, DocsPage } from 'fumadocs-ui/page';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { BuildSetup } from '@/components/setup';
+import { BuildSetup, PresetPicker } from '@/components/setup';
 import { source } from '@/lib/source';
 
 import { PageActions } from '../actions';
@@ -48,7 +48,9 @@ export default async function GuidePage({ params }: Props) {
             toc={toc.filter((heading) => heading.depth === 2 || heading.depth === 3)}
         >
             <DocsBody>
-                <Content components={{ ...defaultMdxComponents, BuildSetup, Callout }} />
+                <Content
+                    components={{ ...defaultMdxComponents, BuildSetup, Callout, PresetPicker }}
+                />
             </DocsBody>
         </DocsPage>
     );

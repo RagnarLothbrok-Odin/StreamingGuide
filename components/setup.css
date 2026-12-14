@@ -58,7 +58,7 @@
   color: var(--color-fd-primary);
   text-underline-offset: 0.2em;
 }
-.setup-route a:hover {
+.setup-route a:where(:hover) {
   text-decoration: underline;
 }
 .setup-builder p,
@@ -130,4 +130,41 @@
   .setup-controls select {
     font-size: 1rem;
   }
+}
+.preset-picker {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 0.875rem;
+  margin-block: 1.25rem;
+}
+.preset-picker a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.125rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  background: var(--color-fd-background);
+  border: 1px solid var(--color-fd-border);
+  border-radius: 0.875rem;
+}
+.preset-picker a:is([aria-current], :hover, :focus-visible) {
+  border-color: #c5f50066;
+  box-shadow: inset 0 0 1.5rem #c5f50009;
+}
+.preset-picker strong {
+  font-size: 1.125rem;
+  font-weight: 650;
+}
+.preset-picker span {
+  flex: 1;
+}
+.preset-picker small {
+  font-size: 0.8125rem;
+  color: var(--color-fd-muted-foreground);
+}
+.preset-picker b {
+  margin-top: 0.375rem;
+  font-weight: 550;
+  color: var(--color-fd-primary);
 }
