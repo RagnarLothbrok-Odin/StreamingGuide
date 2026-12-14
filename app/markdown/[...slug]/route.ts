@@ -24,7 +24,10 @@ export async function GET(_request: Request, { params }: { params: Promise<{ slu
             /^<Callout type="\w+"(?: title="(?<title>[^"]+)")?>$/gmu,
             (_, title) => `**${title ?? 'Note'}**`
         )
-        .replace(/^(?:<\/Callout>|<div className="app-comparison">|<\/div>)\n/gmu, '')
+        .replace(
+            /^(?:<BuildSetup \/>|<\/Callout>|<div className="app-comparison">|<\/div>)\n/gmu,
+            ''
+        )
         .replace(/\]\((?<link>[/#][^)]*)\)/gu, (_, link) => `](${new URL(link, url).href})`);
 
     return new Response(markdown, { headers: { 'Content-Type': 'text/markdown; charset=utf-8' } });
