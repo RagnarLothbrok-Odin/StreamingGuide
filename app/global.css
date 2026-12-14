@@ -86,6 +86,32 @@ body:has(.guide-home) {
   outline: 2px solid currentColor;
   outline-offset: -5px;
 }
+.home-discord-mobile {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  margin-left: auto;
+  color: var(--color-fd-muted-foreground);
+  border-radius: 0.5rem;
+}
+.home-discord-mobile svg {
+  width: 1.125rem;
+  height: 1.125rem;
+}
+.home-discord-mobile:hover {
+  color: var(--color-fd-foreground);
+  background: var(--color-fd-accent);
+}
+#nd-nav .home-discord-mobile + ul + div + div {
+  margin-left: 0;
+}
+@media (min-width: 64rem) {
+  .home-discord-mobile {
+    display: none;
+  }
+}
 @media (max-width: 760px), (max-aspect-ratio: 1 / 1) {
   .guide-home {
     flex-direction: column;
