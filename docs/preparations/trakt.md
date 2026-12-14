@@ -1,6 +1,6 @@
 ---
 title: Connect Trakt
-description: Connect Trakt for watch history and scrobbling—Stremio, Nuvio, or Omni
+description: Connect Trakt for watch history and scrobbling with Stremio or Nuvio
 ---
 
 # Connect Trakt
@@ -21,7 +21,3 @@ Connect Trakt so watch history and scrobbling stay in sync. Steps depend on your
 3. Follow the on-screen steps to connect your Trakt account.
 
 Same path (**Settings** → **Trakt**) on Android TV and other platforms.
-
-## Omni
-
-_Coming soon._

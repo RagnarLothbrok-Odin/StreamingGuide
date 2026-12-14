@@ -72,7 +72,3 @@ Return to the save icon (💾) and click **Install**. Choose any method (e.g., *
 1. Return to the save icon (💾) and click **Install**. Copy the URL shown.
 2. Open your [Nuvio addons page](https://nuvioapp.space/account?tab=addons) (sign in with your [Nuvio account](/install/nuvio) if needed).
 3. Click **Add Addon** (in the **Addons** section), paste the URL, set the name (e.g. **AIOStreams**), then click **Save**.
-
-#### Omni
-
-_Coming soon._

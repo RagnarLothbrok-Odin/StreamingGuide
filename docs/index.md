@@ -5,8 +5,8 @@ title: "Streaming Guide"
 
 hero:
   name: "Streaming Guide"
-  text: "Nuvio · Omni · Stremio"
-  tagline: One guide. Same addons. Nuvio · Omni · Stremio.
+  text: "Nuvio · Stremio"
+  tagline: One guide. Same addons. Nuvio · Stremio.
   actions:
     - theme: brand
       text: Get Started
@@ -24,7 +24,7 @@ hero:
 features:
   - icon: 📱
     title: Pick Your App
-    details: Use Nuvio (Android/iOS), Omni (Apple), or Stremio (all platforms). Same addons work everywhere.
+    details: Use Nuvio (Android/iOS) or Stremio (all platforms). Same addons work everywhere.
   - icon: ⚡
     title: Fast, High‑Quality Streams
     details: Practical defaults that prioritize cached, high‑quality sources for smooth playback.

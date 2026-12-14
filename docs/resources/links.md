@@ -28,11 +28,6 @@ A curated set of official pages and tools used in this guide.
 - [NuvioTV](https://github.com/tapframe/NuvioTV)
 - [Discord](https://discord.gg/KVgDTjhA4H)
 
-### Omni
-
-- [Omni](https://omni.stkc.win/)
-- [Discord](https://discord.com/invite/MkCvXWjeAx)
-
 ### Addons
 
 - [AIOStreams](https://github.com/Viren070/AIOStreams)
@@ -54,7 +49,7 @@ A curated set of official pages and tools used in this guide.
 
 ## Special Thanks
 
-- The Stremio, Nuvio, and Omni teams for tirelessly maintaining their respective apps
+- The Stremio and Nuvio teams for tirelessly maintaining their respective apps
 - All addon developers who build and maintain the ecosystem
 - [Viren070](https://github.com/Viren070) for the countless hours poured into `AIOStreams`, unifying many addons under one configurable experience
 

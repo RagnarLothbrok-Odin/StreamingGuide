@@ -51,7 +51,3 @@ Click **Install** and choose any method (e.g. **Stremio Web**). Confirm to add A
 1. Scroll down and copy your **Install URL**.
 2. Open your [Nuvio addons page](https://nuvioapp.space/account?tab=addons) (sign in with your [Nuvio account](/install/nuvio) if needed).
 3. Click **Add Addon** (in the **Addons** section), paste the URL, set the name (e.g. **AIOMetadata**), then click **Save**.
-
-#### Omni
-
-_Coming soon._
