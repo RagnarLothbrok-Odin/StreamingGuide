@@ -9,12 +9,13 @@
 .env
 
 # ========================
-# VitePress related files
+# Site build output
 # ========================
-
-# VitePress build cache
-/docs/.vitepress/cache
-/docs/.vitepress/dist
+/.next/
+/.source/
+/out/
+/next-env.d.ts
+/tsconfig.tsbuildinfo
 
 # ========================
 # IDEs and editors

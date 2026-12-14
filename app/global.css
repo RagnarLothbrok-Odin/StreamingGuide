@@ -1,0 +1,134 @@
+@import "tailwindcss";
+@import "fumadocs-ui/css/neutral.css";
+@import "fumadocs-ui/css/preset.css";
+
+body {
+  font-family: system-ui, sans-serif;
+}
+:where(header, [role="dialog"]) {
+  --tw-backdrop-blur: ;
+}
+.guide-home {
+  width: min(100% - 2.5rem, 67rem);
+  padding-block: clamp(2.75rem, 7vw, 6rem) 2rem;
+  margin-inline: auto;
+}
+.guide-home h1 {
+  font-size: clamp(2.25rem, 5vw, 3.625rem);
+  font-weight: 720;
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+}
+.home-intro {
+  margin-block: 0.85rem 2.75rem;
+  font-size: 1.125rem;
+  color: var(--color-fd-muted-foreground);
+}
+.guide-home h2 {
+  margin-bottom: 0.8rem;
+  font-size: 1rem;
+  font-weight: 650;
+}
+.start-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+.start-card {
+  display: block;
+  padding: 1.15rem;
+  background: var(--color-fd-card);
+  border: 1px solid var(--color-fd-border);
+  border-radius: 0.55rem;
+}
+.start-card:is(:hover, :focus-visible) {
+  background: var(--color-fd-accent);
+  border-color: var(--color-fd-primary);
+}
+.start-card-title {
+  display: flex;
+  gap: 0.65rem;
+  align-items: center;
+  color: var(--color-fd-primary);
+}
+.start-card h3 {
+  font-size: 1rem;
+  font-weight: 680;
+  color: var(--color-fd-foreground);
+}
+.start-arrow {
+  flex-shrink: 0;
+  margin-left: auto;
+}
+.start-card p {
+  margin-top: 0.55rem;
+  font-size: 0.925rem;
+  line-height: 1.55;
+  color: var(--color-fd-muted-foreground);
+}
+.home-reference {
+  margin-block: 2.6rem 2rem;
+}
+.home-reference ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.65rem;
+  font-size: 0.925rem;
+  color: var(--color-fd-primary);
+}
+.home-reference a {
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+.home-footer {
+  display: flex;
+  gap: 1.25rem;
+  padding-block: 1rem;
+  font-size: 0.85rem;
+  color: var(--color-fd-muted-foreground);
+  border-top: 1px solid var(--color-fd-border);
+}
+.home-footer a:hover {
+  color: var(--color-fd-primary);
+}
+article .prose {
+  max-inline-size: 70ch;
+  line-height: 1.75;
+}
+article .prose :where(h1, h2, h3, h4) {
+  scroll-margin-top: 8rem;
+}
+@media (max-width: 680px) {
+  .start-grid {
+    grid-template-columns: 1fr;
+  }
+  .home-intro {
+    margin-bottom: 1.8rem;
+  }
+  .home-reference ul {
+    display: grid;
+  }
+}
+.home-contributors {
+  margin-bottom: 1.75rem;
+}
+.home-contributors ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.home-contributors img {
+  border-radius: 50%;
+}
+
+@media (max-width: 680px) {
+  .guide-home {
+    padding-top: 2rem;
+  }
+  .start-card {
+    padding: 0.95rem;
+  }
+  article .prose :where(h2, h3) {
+    margin-top: 1.65em;
+  }
+}

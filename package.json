@@ -11,18 +11,32 @@
   },
   "type": "module",
   "scripts": {
-    "docs:dev": "vitepress dev docs",
-    "docs:build": "vitepress build docs",
-    "docs:preview": "vitepress preview docs",
-    "lint": "biome check --files-ignore-unknown=true --diagnostic-level=error --no-errors-on-unmatched docs",
-    "lint:fix": "biome check --write --unsafe --no-errors-on-unmatched --files-ignore-unknown=true docs"
+    "docs:dev": "next dev",
+    "docs:build": "next build",
+    "docs:preview": "bun scripts/preview.ts",
+    "lint": "biome check --files-ignore-unknown=true --diagnostic-level=error --no-errors-on-unmatched app components docs lib scripts next.config.mjs postcss.config.mjs source.config.ts",
+    "lint:fix": "biome check --write --unsafe --no-errors-on-unmatched --files-ignore-unknown=true app components docs lib scripts next.config.mjs postcss.config.mjs source.config.ts",
+    "type-check": "tsc --noEmit"
   },
   "dependencies": {
-    "vitepress": "^2.0.0-alpha.16"
+    "fumadocs-core": "^16.20.5",
+    "fumadocs-mdx": "^16.1.2",
+    "fumadocs-ui": "^16.20.5",
+    "lucide-react": "^1.91.0",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.11",
-    "ultracite": "^8.3.2",
-    "vue": "^3.5.47"
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/bun": "^1.4.5",
+    "@types/mdx": "^2.0.14",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "ultracite": "^8.3.2"
   }
 }

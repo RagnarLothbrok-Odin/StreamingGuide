@@ -8,7 +8,6 @@
     <a href="https://github.com/RagnarLothbrok-Odin/StreamingGuide/network/members"><img src="https://img.shields.io/github/forks/RagnarLothbrok-Odin/StreamingGuide.svg?style=for-the-badge&color=orange" alt="Forks"></a>
     <a href="https://github.com/RagnarLothbrok-Odin/StreamingGuide/issues"><img src="https://img.shields.io/github/issues/RagnarLothbrok-Odin/StreamingGuide.svg?style=for-the-badge&color=red" alt="Issues"></a>
     <a href="https://github.com/RagnarLothbrok-Odin/StreamingGuide/blob/main/LICENSE"><img src="https://img.shields.io/github/license/RagnarLothbrok-Odin/StreamingGuide.svg?style=for-the-badge&color=blue" alt="License"></a>
-    <a href="#"><img src="https://img.shields.io/badge/Made%20with-vitepress-8877ff?style=for-the-badge&logo=vitepress&logoColor=white" alt="Made with VitePress"></a>
   </p>
 
   <p><em>One guide. Same addons. <strong>Nuvio</strong> · <strong>Stremio</strong>.</em></p>

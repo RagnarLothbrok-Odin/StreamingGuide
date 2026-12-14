@@ -1,0 +1,48 @@
+import { Callout } from 'fumadocs-ui/components/callout';
+import defaultMdxComponents from 'fumadocs-ui/mdx';
+import { DocsBody, DocsPage } from 'fumadocs-ui/page';
+import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
+import { source } from '@/lib/source';
+
+interface Props {
+    params: Promise<{ slug: string[] }>;
+}
+
+export function generateStaticParams() {
+    return source.generateParams();
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+    const page = source.getPage((await params).slug);
+    if (!page) {
+        notFound();
+    }
+    return {
+        title: page.data.title,
+        description: page.data.description,
+        alternates: { canonical: page.url },
+    };
+}
+
+export default async function GuidePage({ params }: Props) {
+    const page = source.getPage((await params).slug);
+    if (!page) {
+        notFound();
+    }
+    const { body: Content, toc } = await page.data.load();
+    return (
+        <DocsPage
+            editOnGithub={{
+                owner: 'RagnarLothbrok-Odin',
+                repo: 'StreamingGuide',
+                path: `docs/${page.path}`,
+            }}
+            toc={toc.filter((heading) => heading.depth === 2 || heading.depth === 3)}
+        >
+            <DocsBody>
+                <Content components={{ ...defaultMdxComponents, Callout }} />
+            </DocsBody>
+        </DocsPage>
+    );
+}

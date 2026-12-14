@@ -1,0 +1,125 @@
+---
+description: Learn how to contribute to the Streaming Guide by following this step-by-step guide. Fork and clone the repository, set up your development environment, make changes, and submit a pull request for review. Start contributing today!
+---
+
+# Contributing Guidelines
+
+We're delighted by your interest in contributing to the Streaming Guide! To streamline your contribution process, we have provided a detailed, step-by-step guide below.
+
+<Callout type="idea">
+
+For ease of managing your contributions, we recommend using [GitHub Desktop](https://desktop.github.com/), a GUI-based GitHub client.
+
+</Callout>
+
+## Forking and Cloning the Repository
+
+Follow these steps to fork the repository, clone it, create a new branch, and set up your local development environment:
+
+1. Go to the GitHub page of the project [by clicking here](https://github.com/RagnarLothbrok-Odin/StreamingGuide)
+2. Click on `Fork` in the top right corner. This will create a copy of the repository in your GitHub account
+3. Open [GitHub Desktop](https://desktop.github.com/).
+4. In the top menu of GitHub Desktop, navigate to `File` > `Clone Repository...`.
+5. In the GitHub.com category, you should see the repository that you forked.
+6. To clone the repository, click on `Clone`.
+7. Upon completion of the cloning process, navigate to `Current Branch`, then select `New Branch`. Here, input a descriptive name for your new branch.
+
+<Callout type="warn">
+
+The main branch is a protected branch. As such, direct editing is not allowed. Always create a new branch for your changes.
+
+</Callout>
+
+8. Navigate to the `StreamingGuide` directory in your local environment.
+9. Open the project in an Integrated Development Environment (IDE) of your choice. We recommend [Visual Studio Code](https://code.visualstudio.com/), a feature-rich, free IDE.
+
+## Setting Up the Development Environment
+
+Choose from the two options below to set up your development environment:
+
+### Option 1 (Recommended)
+
+To set up an optimal development environment:
+
+1. [Install Bun](https://bun.sh/). This project uses Bun as the package manager and runtime.
+2. [Install Node.js](https://nodejs.org/). We recommend the Long-Term Support (LTS) version.
+3. After installation, open the terminal within your IDE and execute the following command:
+
+```shell
+bun install
+```
+
+4. Start the documentation development server:
+
+```shell
+bun run docs:dev
+```
+
+5. The terminal will then display a local URL, such as `http://localhost:3000`. Visit this URL in your web browser to see the documentation. The page will automatically refresh as you modify the source files.
+
+### Option 2
+
+This method lets you work directly with MDX files, although it might not accurately render specific Fumadocs features.
+
+1. Open [Visual Studio Code](https://code.visualstudio.com/) or your preferred IDE.
+2. Install the [Markdown Preview Enhanced](https://marketplace.visualstudio.com/items?itemName=shd101wyy.markdown-preview-enhanced) extension for Visual Studio Code. This can be found in the `Extensions` tab on the sidebar.
+3. Open any markdown file from the `docs` directory.
+4. To enable the Markdown Preview, open the command palette with `Ctrl + Shift + P` (Windows) or `Cmd + Shift + P` (Mac).
+5. Search for `Markdown Preview` and select `Markdown: Open Preview`.
+
+<Callout type="warn">
+
+Keep in mind that Fumadocs offers additional features not available in standard markdown. Therefore, this method may not precisely reflect the final formatting when viewed on the actual documentation website.
+
+</Callout>
+
+## Submitting Changes
+
+Once you've made changes, follow the steps below to submit them for review:
+
+1. If you chose Option 1 under [Setting Up the Development Environment](#option-1-recommended), ensure the pages will build correctly by running the following command:
+
+```shell
+bun run docs:build
+```
+
+<Callout type="error">
+
+If the output displays `Command failed` or any other error message, there is an issue. The error message should provide insight into the problem. If you're unsure about the issue, you can contact us in our [Discord Server](https://discord.gg/Q3ZhdRJ).
+
+</Callout>
+
+2. Open GitHub Desktop. The left-hand pane will show the number of changed files.
+3. You can view the changes made to each file. Select one file at a time and fill out the `Summary (required)` field. If needed, provide additional details in the `Description` field. Click on `Commit to the branch you created` to commit your changes.
+4. Now, click on `Push changes to x` _(x being the name of the branch you created)_ to upload your changes to GitHub.
+
+<Callout type="idea">
+
+If you've committed all the files, well done! Your next step will be to push your changes to GitHub and create a Pull Request.
+
+</Callout>
+
+## Creating a Pull Request
+
+Follow these steps to create a pull request to propose merging your changes into the main branch:
+
+1. With all your changes committed and pushed to your remote branch, it's time to create a pull request.
+2. Go to your forked repository on GitHub's website.
+3. Click on `New pull request`. You'll be redirected to the original repository's page.
+4. Ensure the base repository is `base: main` and the head repository is `<your_username>/<your_branch_name>`.
+5. Review your changes and fill out the form with a clear description of what you changed and why.
+6. Click on `Create pull request`.
+7. A maintainer will review the pull request. The deployment workflow builds the site after changes reach `main`, so include the result of your local `bun run docs:build` check in the pull request.
+
+## What Can You Contribute?
+
+Here are some ways you can help improve the Streaming Guide:
+
+- **Fix typos or errors** - Spotted a mistake? Submit a quick fix!
+- **Update outdated information** - Help keep the guide current
+- **Add new content** - Document new addons, features, or configurations
+- **Improve clarity** - Make explanations easier to understand
+- **Add screenshots** - Visual guides are always helpful
+- **Suggest improvements** - Have ideas? Open an issue to discuss
+
+Thank you for your commitment to improving the Streaming Guide! 🎬
