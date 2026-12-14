@@ -1,20 +1,19 @@
 ---
 title: AIOStreams Formatter Configuration
-description: Custom formatting settings for optimal streaming results display
+description: Change the title and description shown for each AIOStreams result.
 ---
 
 # AIOStreams Formatter Configuration
 
-Use these templates to make stream titles readable at a glance.
+The formatter controls what each result displays. The title example below puts cache status, resolution, and addon name on the first line. The description adds details such as episode, quality, codec, and file size.
 
 ## Access
 
-1. Open your AIOStreams configuration
-2. Sidebar → **Streams → Formatter**. Select the custom formatter and use its preview to check your edits.
+Open **Streams → Formatter** in AIOStreams and select the custom formatter. Copy your current title and description before editing, then check the preview before saving.
 
 ## Custom Title
 
-These are optional examples you can copy or adapt. The imported template already has its own formatter. See the [AIOStreams Custom Formatter reference](https://aiostreams.org/reference/custom-formatter/) for supported fields and syntax.
+Paste this into the title field to try it. If you imported the guide’s template, it already includes a formatter, so you can leave it as is.
 
 ```ts
 {service.cached["⚡ "||"⏳ "||""]}{stream.resolution::exists["{stream.resolution}"||"Unknown resolution"]} · {addon.name}
@@ -28,6 +27,8 @@ The cache icon appears when the service reports a cache state. Which results app
 
 ## Custom Description
 
+Paste this into the description field. It uses the filename when the title is missing and leaves out details the result doesn’t provide.
+
 ```ts
 {stream.title::exists["{stream.title}"||"{stream.filename}"]}{? ({stream.year})?}{? · {stream.seasonEpisode::join('')}?}{? · {stream.quality}?}{? · {stream.encode}?}{? · {stream.size::rbytes}?}
 ```
@@ -38,3 +39,5 @@ Example output:
 ⚡ 2160p · Example Addon
 Example Film (2026) · BluRay · HEVC · 12 GB
 ```
+
+See the [AIOStreams Custom Formatter reference](https://aiostreams.org/reference/custom-formatter/) for more fields and syntax.

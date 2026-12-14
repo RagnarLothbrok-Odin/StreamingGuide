@@ -1,22 +1,25 @@
 ---
 title: AIOStreams Filter Configuration
-description: Adjust which stream results AIOStreams keeps and how it ranks them
+description: Recover missing results, hide incompatible streams, and rank the sources you keep.
 ---
 
 # AIOStreams Filter Configuration
 
-Open **Streams → Filters** in your AIOStreams configuration. Switch to **Advanced** under **Manage → Configuration** if a setting is hidden. Check the imported settings before changing them.
+Open **Streams → Filters** in AIOStreams. If a setting is hidden, switch to **Advanced** under **Manage → Configuration**. If you imported the guide’s template, check the current settings first. Change one setting at a time and search for the same title again so you can see what changed.
 
 ## Control which results appear
 
-- **Source → Cached and uncached:** Excluding uncached results reduces waits for a provider to fetch a file, but can leave some titles with no results. Check this first if a title has no sources.
-- **Source → Stream Type:** A required list containing **Debrid** and **Usenet** keeps only those stream types. Review that list and any exclusions if your app or instance uses other stream types.
-- **Quality → Resolution:** Excluding **Unknown** can hide files whose resolution the source couldn't identify. Exclude higher resolutions if your connection or device can't play them reliably.
-- **Quality → Quality and Visual Tags:** Exclude formats your devices cannot play, such as 3D or certain Dolby Vision releases. Use **Source → Size and Bitrate** if large releases buffer.
-- **Matching:** Title and year matching use [TMDB credentials](/accounts/tmdb). Check the matching rules if valid results disappear, particularly for titles with alternate names.
+| If you see… | Check… |
+| --- | --- |
+| A title has few or no streams | **Source → Cached and uncached**. Excluding uncached streams avoids waiting for a provider to fetch a file, but can leave a title with no results. |
+| Streams from a service or addon are missing | **Source → Stream Type**. If only **Debrid** and **Usenet** are required, other stream types won’t appear. Review exclusions too. |
+| Results are missing for a title with alternate names or release years | **Matching**. Review title and year matching and check the [TMDB credentials](/accounts/tmdb) used by your instance. |
+| Streams are listed with no resolution, or your device struggles with higher resolutions | **Quality → Resolution**. Keep **Unknown** if you want results whose resolution couldn’t be detected. Exclude higher resolutions if they don’t play reliably. |
+| Some streams have bad colours or won’t play | **Quality → Quality and Visual Tags**. Exclude formats your device doesn’t support, such as 3D or certain Dolby Vision releases. |
+| Large files buffer | **Source → Size and Bitrate**. Try a smaller or lower bitrate source before setting a cap. |
 
 ## Rank the results you keep
 
-**Preferred** lists affect ranking when their corresponding key is active under **Streams → Results → Sort order**. For example, set a preferred language and include the language sort key to rank that language higher. Use **Streams → Results → Duplicates** to reduce repeated copies of a release.
+Use **Preferred** when you want to move a result up the list. For example, set a preferred language under **Filters**, then enable the matching sort key under **Streams → Results → Sort order**. Use **Streams → Results → Duplicates** if you see repeated copies of the same release.
 
-See the [AIOStreams settings reference](https://aiostreams.org/configuration/options/#filters) for the full list and the difference between required, excluded, included, and preferred filters.
+See the [AIOStreams settings reference](https://aiostreams.org/configuration/options/#filters) for how required, excluded, included, and preferred filters behave.
