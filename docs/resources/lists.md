@@ -1,54 +1,24 @@
 ---
 title: Lists
-description: Discover popular lists and how to add them to your setup
+description: Add MDBList and Trakt lists as catalogs in AIOMetadata
 ---
 
 # Lists
 
-Adding lists to your configuration can enhance the user experience. It’s a standout feature of the platform and an easy way to keep your streaming catalogs fresh.
+AIOMetadata can display lists as catalogs. Available integrations depend on the instance you use. Connect [MDBList](/accounts/mdblist) for MDBList catalogs, or connect Trakt on an instance that offers it.
 
-This is just a small sample of some available lists.
+## Add MDBList catalogs
 
-## Installing MDBLIsts Lists
+1. Open your AIOMetadata configuration and confirm that your MDBList key is set in **Integrations**.
+2. Open **Catalogs** and choose the MDBList integration. Use **Add Single List by URL** to add a list you can access.
+3. Enable the new catalog, move it where you want it, and save your configuration.
+4. Check the result in your app. If the catalog still doesn't appear after refreshing, copy the current install URL and reinstall AIOMetadata. Keep only one copy of that configuration to avoid duplicate rows.
 
-This guide features a curated set of lists that can be accessed through [AIOMetadata](/addons/aiometadata).
+## Add Trakt catalogs
 
-While AIOMetadata itself cannot import Trakt lists directly, it does support importing lists from [MDBLists](https://mdblist.com).
+1. Open AIOMetadata **Integrations** and look for **Trakt**. Some hosts offer a device code and others open an authorization page. Follow the instructions for your instance.
+2. In **Catalogs**, add the Trakt lists or watchlist you want and save. Check the result in your app as you would for MDBList catalogs.
 
-To add MDBLists to AIOMetadata:
+Trakt catalogs display lists from Trakt. For playback reporting and watch history, follow [Connect Trakt](/preparations/trakt) in your player. A free Trakt account can connect one community app, so check your [Trakt account connections](/accounts/trakt) before authorizing a separate list integration.
 
-1. Open your AIOMetadata configuration.
-2. Enter your AIOMetadata password.
-3. In the navigation bar, click `Catalogs`.
-4. Click on `Manage MDBList Integration`.
-5. Follow the on-screen prompts. For most users, `Add Single List by URL` will be the main option, but you can also import more lists as explained in the interface.
-6. When finished, select `Save & Close`.
-7. In the navigation bar, click `Configuration`.
-8. Click `Save Configuration`.
-9. Reinstall AIOMetadata: Click `Install` and choose your preferred installation method.
-
-:::: warning
-This step is essential, your app will only display your catalogs correctly if you follow this process.
-::::
-
-12. Remove the original `AIOMetadata` addon instance, and ensure the new one appears above `AIOStreams`.
-
-:::: danger
-Remove the previous `AIOMetadata` instance to prevent duplicate catalogs.
-::::
-
-## Installing Trakt Lists
-
-Although this guide doesn’t provide built-in support for importing Trakt lists directly, there are several popular community addons that make it possible:
-
-- [StremThru List](https://stremthru.13377001.xyz/stremio/list/configure)
-- [AIOLists](https://aiolists.elfhosted.com/configure)
-
-You can use these addons in a few different ways:
-
-- Add them to AIOMetadata (recommended)
-- Add them to AIOStreams
-- Add them directly to your app
-
-We recommend using the AIOMetadata method. Here’s how it works:  
-First, configure one of the Trakt-capable list addons above and add your desired Trakt lists. Once set up, open [AIOMetadata](/addons/aiometadata), go to the `Catalogs` page, and select `Import Custom Manifest`. Paste the manifest URL from the lists addon to import your Trakt lists into AIOMetadata catalogs.
+If your AIOMetadata instance has no Trakt integration, use a compatible list addon such as [StremThru List](https://stremthru.13377001.xyz/stremio/list/configure). You can install its manifest in your player or import its catalogs in AIOMetadata using **Import Custom Manifest** if your instance offers that option.

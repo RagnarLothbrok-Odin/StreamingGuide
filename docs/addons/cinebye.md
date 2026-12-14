@@ -1,40 +1,24 @@
 ---
-title: Cinebye (Stremio app only)
-description: Configure your Stremio addon list once—after you've installed AIOStreams and AIOMetadata
+title: Cinebye (optional, Stremio only)
+description: Back up your Stremio addons and optionally hide duplicate Cinemeta results
 ---
 
-# Cinebye (Stremio app only)
+# Cinebye (Optional, Stremio Only)
 
-## 1) Open Cinebye
+Keep Cinemeta and OpenSubtitles installed during setup. If AIOMetadata and AIOStreams work and you want fewer duplicate results, Cinebye can hide parts of Cinemeta.
 
-- Go to [cinebye.dinsden.top](https://cinebye.dinsden.top/)
-- In the category **1 Authenticate**, sign in with your Stremio account details.
+## 1. Back up your addon settings
 
-## 2) Options (Cinemeta)
+[Cinebye on ElfHosted](https://cinebye.elfhosted.com/) is a third-party tool that asks for access to your Stremio account. Skip this step if you'd prefer to keep your default addon settings.
 
-In **2 Options**, enable all three:
+If you use it, authenticate on the Cinebye site, select **Download Backup**, and keep the backup private. Confirm that search, catalogs, playback, and subtitles work in Stremio before changing anything.
 
-- ✅ Remove Cinemeta Search
-- ✅ Remove Cinemeta Catalogs
-- ✅ Remove Cinemeta Metadata
+## 2. Change one option at a time
 
-:::: danger
-Disabling Cinemeta is only safe because this guide uses **AIOMetadata** for metadata. Make sure AIOMetadata is installed first.
-::::
+Start with **Remove Cinemeta Catalogs** if your home rows are duplicated, or **Remove Cinemeta Search** if search results are duplicated. Leave **Remove Cinemeta Metadata** off so Cinemeta can still provide title and episode details.
 
-## 3) Manage addons
+Select **Sync to Stremio**, then check the device you normally watch on. Verify search, the Discover tab, and episode playback before changing another option.
 
-- Scroll down to **📦 Manage Addons**
-- Click ❌ on all **default** addons (not Cinemeta—leave Cinemeta installed but disabled above)
-- Drag to get this order at the top:
-  1. **AIOMetadata**
-  2. **AIOStreams**
-  3. **Cinemeta**
+## 3. Restore Cinebye changes if needed
 
-:::: warning
-Don’t remove Cinemeta entirely. Keeping it installed (with features disabled) avoids edge cases and crashes.
-::::
-
-## 4) Sync
-
-- Scroll up to **⚙️ Sync Addons** → **Sync to Stremio**
+Use **Reset Cinemeta** to restore its default features, or load your backup under **Restore** and select **Restore Configuration** to recover your earlier addon setup. Check Stremio again after restoring.

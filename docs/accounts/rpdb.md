@@ -5,12 +5,12 @@ description: Step-by-step guide for RPDB (Rating Poster Database) setup
 
 # RPDB (Optional)
 
-RPDB overlays ratings on posters inside Stremio.
+RPDB adds rating badges to posters supplied by addons that support it.
 
 ## Option A - Free API (Recommended Start)
 
 - No account required
-- Use this key later in AIOStreams/AIOMetadata: `t0-free-rpdb`
+- Use the public key `t0-free-rpdb` in the addon's RPDB field if you want rating badges. In AIOStreams, check **Catalogs** for poster settings.
 
 ## Option B - Patreon Subscription
 

@@ -1,51 +1,22 @@
 ---
 title: AIOStreams Filter Configuration
-description: Custom content filtering settings for optimal streaming results display
+description: Adjust which stream results AIOStreams keeps and how it ranks them
 ---
 
 # AIOStreams Filter Configuration
 
-These filters prioritize quality and readability of results.
+Open **Streams → Filters** in your AIOStreams configuration. Switch to **Advanced** under **Manage → Configuration** if a setting is hidden. Check the imported settings before changing them.
 
-## Access
+## Control which results appear
 
-1. Open your AIOStreams configuration
-2. Sidebar → **Filters**
+- **Source → Cached and uncached:** Excluding uncached results reduces waits for a provider to fetch a file, but can leave some titles with no results. Check this first if a title has no sources.
+- **Source → Stream Type:** A required list containing **Debrid** and **Usenet** keeps only those stream types. Review that list and any exclusions if your app or instance uses other stream types.
+- **Quality → Resolution:** Excluding **Unknown** can hide files whose resolution the source couldn't identify. Exclude higher resolutions if your connection or device can't play them reliably.
+- **Quality → Quality and Visual Tags:** Exclude formats your devices cannot play, such as 3D or certain Dolby Vision releases. Use **Source → Size and Bitrate** if large releases buffer.
+- **Matching:** Title and year matching use [TMDB credentials](/accounts/tmdb). Check the matching rules if valid results disappear, particularly for titles with alternate names.
 
-## Filter Categories
+## Rank the results you keep
 
-### Cache
+**Preferred** lists affect ranking when their corresponding key is active under **Streams → Results → Sort order**. For example, set a preferred language and include the language sort key to rank that language higher. Use **Streams → Results → Duplicates** to reduce repeated copies of a release.
 
-- **Exclude Uncached**: Enabled - avoid slow or unreliable sources
-
-### Resolution
-
-- **Excluded**: Unknown
-- **Preferred Order**: 2160p → 1080p → 720p → 576p
-
-### Quality
-
-- **Excluded**: CAM, TS, TC, SCR, Unknown
-- **Preferred Order**: BluRay REMUX → BluRay → WEB‑DL → WEBRip → HDRip → DVDRip → HDTV
-
-### Stream Types
-
-- **Required**: Usenet, Debrid
-- **Excluded**: P2P
-- **Preferred Order**: Debrid, Usenet
-
-### Visual Tags
-
-- **Excluded**: 3D
-
-### Language
-
-- **Preferred**: English (adjust to your preference)
-
-### Content Matching
-
-- **TMDB Matching**: Enabled - improves search accuracy
-
-### Deduplicator
-
-Removes duplicate results when multiple addons report the same stream.
+See the [AIOStreams settings reference](https://aiostreams.org/configuration/options/#filters) for the full list and the difference between required, excluded, included, and preferred filters.

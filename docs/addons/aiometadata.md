@@ -5,7 +5,7 @@ description: Enhanced metadata addon for better movie and TV show information
 
 # AIOMetadata Addon
 
-AIOMetadata replaces default metadata with richer info from TMDB/TVDB plus optional FanArt/RPDB visuals. It also provides a carefully curated collection of catalogs.
+AIOMetadata adds catalogs, search, and metadata from providers such as TMDB and TheTVDB. This guide's configuration includes curated catalogs and supports optional FanArt and RPDB artwork.
 
 ## Install and Configure
 
@@ -19,24 +19,22 @@ AIOMetadata replaces default metadata with richer info from TMDB/TVDB plus optio
 
 ### 3) Import Configuration
 
-- **Configuration** tab → **Import Configuration** → select the file from step 1
+- Open **Configuration → Import Configuration** and select the downloaded JSON. If you already use AIOMetadata, export a backup first and review the imported settings before saving.
 
 ### 4) Add API Keys
 
 - **Integrations** tab
-  - **TMDB**: paste your [key](/accounts/tmdb#get-your-api-key)
-  - **TVDB**: paste your [key](/accounts/tvdb#get-your-api-key-create-an-app)
+  - **TMDB**: use the instance default if provided, or paste your [TMDB API key](/accounts/tmdb#get-your-api-key) into the API Key field.
+  - **TVDB**: needed if your configuration uses TheTVDB and the instance requires you to supply a key. See [TheTVDB access options](/accounts/tvdb).
   - **FanArt**: optional; paste key ([FanArt account](/accounts/fanart))
   - **RPDB**: optional; use `t0-free-rpdb` or your own key ([RPDB account](/accounts/rpdb#option-b-patreon-subscription))
-  - **MDBList**: paste your [key](/accounts/mdblist#get-your-api-key)
+  - **MDBList**: enter your [MDBList key](/accounts/mdblist#get-your-api-key) to use MDBList catalogs that require it. Other catalog providers can work without MDBList.
 
 ### Catalog Management
 
 Drag to reorder catalogs in the `Catalogs` page; disable by toggling the 👁️ icon on the corresponding catalog item.
 
-:::: danger Important
-Catalog changes aren’t pushed automatically. If you change catalogs in the future, uninstall and reinstall AIOMetadata in your app to refresh.
-::::
+Save catalog changes and check your app. If the catalog list still shows the old setup after refreshing, reinstall AIOMetadata from its current manifest and remove any duplicate copy. See [Lists](/resources/lists) to add MDBList or Trakt catalogs.
 
 ### 5) Save and Install
 
@@ -44,10 +42,12 @@ Catalog changes aren’t pushed automatically. If you change catalogs in the fut
 
 #### Stremio
 
-Click **Install** and choose any method (e.g. **Stremio Web**). Confirm to add AIOMetadata.
+Click **Install** and open it in Stremio or Stremio Web. Sign in before using the web option, then confirm AIOMetadata appears in your addons.
 
 #### Nuvio
 
 1. Copy the HTTPS manifest URL from the install options.
 2. [Add it to your Nuvio profile](/install/nuvio#add-an-addon-by-url).
 3. Move AIOMetadata above other metadata addons so Nuvio uses it first.
+
+Check that a catalog opens and title details load before changing your default metadata addon. Keep the personalized install URL private.

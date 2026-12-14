@@ -1,73 +1,46 @@
 ---
 title: AIOStreams Addon
-description: The main hub and core addon for your Stremio setup
+description: Configure AIOStreams for Nuvio or Stremio
 ---
 
 # AIOStreams Addon
 
-AIOStreams is the core hub of this setup. It aggregates sources, integrates your debrid provider, manages catalogs, and centralizes configuration - giving you a powerful experience through a single addon.
+AIOStreams combines results from the addons and services you configure. The template applies starting settings for sources, filters, sorting, and formatting.
 
-## Choose an Instance
+## 1. Choose an instance
 
-Select which AIOStreams instance to use. Some are more stable, others get updates first.
+Start with a stable instance from the [AIOStreams public instance directory](https://aiostreams.org/getting-started/public-instances/). Available sources, services, and stream types vary by host. For example, the public ElfHosted instance disables Torrentio and restricts some stream types. Check the directory before choosing an instance for a specific source or service.
 
-- **Official**: [aiostreams.elfhosted.com](https://aiostreams.elfhosted.com) - _Torrentio disabled_
-- **Community**: [aiostreams.fortheweak.cloud](https://aiostreams.fortheweak.cloud)
-- **Community Nightly**: [aiostreams-nightly.fortheweak.cloud](https://aiostreams-nightly.fortheweak.cloud/)
-- **Community**: [aiostreamsfortheweebsstable.midnightignite.me](https://aiostreamsfortheweebsstable.midnightignite.me)
-- **Community Nightly**: [aiostreamsfortheweebs.midnightignite.me](https://aiostreamsfortheweebs.midnightignite.me)
+## 2. Import the template
 
-:::: warning Recommended
-Torrentio is a major addon but is disabled on the official instance. We recommend a stable community-hosted instance if you want Torrentio.
-::::
+1. Open the instance's configuration page. Select **Use a Template** on **Home** (called **About** on older versions).
+2. Click the import icon in the template browser and paste this URL:
 
-## Install and Configure
+   ```text
+   https://share.valhalladev.org/u/streaming-guide-configuration-template.json
+   ```
 
-### 1) Open Your Chosen Instance
+3. Select **Go**, check that you're importing the Streaming Guide template, then select **Use This Template Now**.
 
-Navigate to the instance you picked [here](#choose-an-instance).
+You can also [download the template file](https://share.valhalladev.org/u/streaming-guide-configuration-template.json?download=true) and select it with the file option in the template importer.
 
-### 2) Import the Template
+## 3. Set up services and metadata
 
-- Click the save icon (💾) in the sidebar
-- Under “BACKUPS”, click “Import”
-- Click “Import Template”
-- Paste this URL (use the copy button):
+1. Follow the template prompts and select only the [services you use](/accounts/debrid). Enter the corresponding credentials when prompted.
+2. If a TMDB credential is needed for matching and your instance doesn't supply one, enter either the [TMDB API Key or API Read Access Token](/accounts/tmdb#get-your-api-key). Check **Services → Metadata** to see the fields and defaults.
+3. [TVDB](/accounts/tvdb) is optional in AIOStreams. Add a TVDB key if your setup calls for one.
+4. Apply the template and review **Addons** and **Services**. If a source is unavailable on your instance, leave it disabled or choose an instance that supports it. Review the [filters](/configuration/filters) if your source types differ from the template defaults.
 
-  ```text
-  https://share.valhalladev.org/u/streaming-guide-configuration-template.json
-  ```
+## 4. Save and install
 
-  Or [download directly](https://share.valhalladev.org/u/streaming-guide-configuration-template.json?download=true) and use “Import from File”.
-- Select `Go` followed by `Use This Template Now`
+Create a configuration password when prompted and save. Keep the configuration ID (UUID) and password somewhere safe. Treat the personalized manifest URL as private.
 
-### 3) Select Services
+### Stremio
 
-Choose which service [providers](/accounts/debrid) you use, then click **Next**.
+Open the **Stremio** install page and choose **Install to Stremio** or **Install to Stremio Web**. For the web option, sign in to your Stremio account first. Confirm that AIOStreams appears in your installed addons.
 
-### 4) Add API Keys
+### Nuvio
 
-- **Services**: Paste your API token(s) for your [debrid providers](/accounts/debrid#get-your-api-token-you-ll-paste-it-later)
-- **TMDB**: Enter both TMDB [tokens](/accounts/tmdb#get-your-api-key)
-- **TVDB**: Enter TVDB [token](/accounts/tvdb#get-your-api-key-create-an-app)
+Copy the **Direct Manifest URL** from the **Stremio** install page and [add it to your Nuvio profile](/install/nuvio#add-an-addon-by-url).
 
-Then select **Load Template**.
-
-::: warning
-If the instance you selected does **not** support Torrentio, it will have been automatically removed.
-:::
-
-### 5) Create Your Configuration
-
-In “CREATE CONFIGURATION”, set a password and click **Create**.
-
-### 6) Install into your app
-
-#### Stremio
-
-Return to the save icon (💾) and click **Install**. Choose any method (e.g., **Stremio Web**) and confirm.
-
-#### Nuvio
-
-1. Copy the HTTPS manifest URL from the install options.
-2. [Add it to your Nuvio profile](/install/nuvio#add-an-addon-by-url).
+If you get addon or validation errors when saving, check the named addon or credential in the configuration. The [upstream setup guide](https://aiostreams.org/configuration/setup/) covers common save and install errors.

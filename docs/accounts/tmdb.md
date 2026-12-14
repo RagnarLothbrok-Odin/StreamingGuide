@@ -15,9 +15,9 @@ TMDB provides rich movie/TV metadata used by AIOMetadata and improves title matc
 ## Get Your API Key
 
 1. Visit your [settings page](https://www.themoviedb.org/settings/api)
-2. Create a new API key (read access is sufficient for our use)
-3. Copy the key-you’ll paste it into AIOMetadata/AIOStreams later
+2. Request an API key if you haven't already. TMDB shows an **API Key** and an **API Read Access Token** in the API settings.
+3. In AIOMetadata, use the **API Key** for the TMDB API Key field if the instance asks for one. In AIOStreams, use either credential in its matching field if the instance doesn't already provide one.
 
 :::: tip Why TMDB?
-Better metadata and matching than your apps default provider; pairs well with TVDB for TV coverage.
+TMDB supplies title and episode metadata for AIOMetadata. AIOStreams uses it for features such as title and year matching. See the [TMDB authentication reference](https://developer.themoviedb.org/v4/docs/authentication-application) for the two credential formats.
 ::::

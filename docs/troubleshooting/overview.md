@@ -7,15 +7,19 @@ description: Common issues and quick fixes
 
 ### Fetched Sources Not Playing
 
-One of the most common reasons an item refuses to play is an expired debrid subscription. It's easy to miss a renewal, and it isn't always obvious when your account has lapsed. Check your debrid status first.
+Check your debrid or Usenet subscription and credentials, then try a different source. If the same source works on another device, check whether the first device supports its video and audio formats.
+
+### No Streams Listed
+
+Confirm AIOStreams is installed on your active account or profile. Check that your chosen instance supports the addon and service you enabled. In [Filters](/configuration/filters), review uncached exclusions, required stream types, and excluded resolutions. Try relaxing one filter at a time and search again.
 
 ### No Search Results
 
-This can happen with this configuration because we [disabled Cinemeta search](/addons/cinebye) to reduce duplicate results. On rare occasions, TMDB's API may also experience an outage, which results in no search results. Your options are to wait for it to recover or re‑enable Cinemeta search; there isn't much downside to running both, other than duplicate results. It is also possible that search may take slightly longer to return results.
+Check that AIOMetadata is installed and that its search provider works. In Nuvio, confirm the addon is enabled on your active profile. In Stremio, if you changed Cinemeta with [Cinebye](/addons/cinebye), reset Cinemeta to restore its default search, then try again.
 
 ### No Audio
 
-It's rare but possible to encounter an audio codec your device doesn't support. This is more common on desktop environments than on Android TV devices. If this happens, either select a source with a supported audio codec or exclude the unsupported codec in your AIOStreams filters. [See filters](/configuration/filters).
+Select another audio track or try a source with a codec your device supports. If the same format consistently fails, exclude the relevant audio tag or channel in [AIOStreams filters](/configuration/filters).
 
 ### Purple/Green Tint
 
@@ -23,11 +27,11 @@ Similar to audio issues, video codec or format problems can cause a purple/green
 
 ### Buffering
 
-This setup prioritizes the highest‑quality sources and does not account for your internet speed. If you experience buffering, the most common cause is that the file's bitrate/size is too high for your connection. Try a source with a smaller file size; if that fixes it, set a maximum file size in AIOStreams [configuration](/configuration/filters). You can also exclude 4K streams on slower connections, as 4K files are typically much larger.
+Try a lower bitrate or smaller file. If that helps, use **Size and Bitrate** in [AIOStreams Filters](/configuration/filters) to cap the results you see. You can also exclude 4K releases for devices or connections that struggle to play them.
 
 ### Subtitle Sync Issues
 
-Some files include embedded subtitles, which usually sync correctly. However, if there are no embedded subtitles, the OpenSubtitles addon is used. Mismatches can occur because different releases of the same video may differ slightly, so the subtitle track may not align perfectly. Try selecting subtitles that match your release, choose another source, or adjust the subtitle delay in your player.
+Try the embedded subtitle track first. For external subtitles, check that you have a subtitle addon such as OpenSubtitles installed and enabled, and select a track that matches the release. If the timing is still off, adjust the subtitle delay in your player or try a different source.
 
 ### Audio Sync Issues
 
@@ -37,7 +41,7 @@ This is rare, but it can happen. Backing out and re‑selecting the same source 
 
 ### Scrobbling
 
-Scrobbling reports what you're currently watching to Trakt. Sometimes it stops updating or marking items as "watching."
+Scrobbling reports playback to Trakt. If new playback stops appearing, check the player connection under [Connect Trakt](/preparations/trakt) and review any authorization errors or community app limits.
 
 You can also verify whether Trakt is experiencing an outage:
 

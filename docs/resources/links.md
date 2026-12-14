@@ -19,7 +19,7 @@ A curated set of official pages and tools used in this guide.
 
 - [Stremio](https://www.stremio.com)
 - [Stremio Addon Browser](https://stremio-addons.net)
-- [Cinebye](https://cinebye.dinsden.top)
+- [Cinebye on ElfHosted](https://cinebye.elfhosted.com/)
 - [Discord](https://discord.com/servers/stremio-community-667359689780101130)
 
 ### Nuvio
@@ -32,6 +32,7 @@ A curated set of official pages and tools used in this guide.
 ### Addons
 
 - [AIOStreams](https://github.com/Viren070/AIOStreams)
+- [AIOStreams public instances](https://aiostreams.org/getting-started/public-instances/)
 - [AIOStreams Discord](https://discord.viren070.me)
 - [AIOMetadata](https://github.com/cedya77/aiometadata)
 - [Torrentio](https://torrentio.strem.fun)
@@ -40,6 +41,7 @@ A curated set of official pages and tools used in this guide.
 - [TorrentsDB](https://torrentsdb.com)
 - [StremThru Torz](https://stremthru.13377001.xyz/stremio/torz)
 - [OpenSubtitles](https://opensubtitles.stremio.homes)
+
 ### Debrid Services
 
 - [Premiumize](https://www.premiumize.me)

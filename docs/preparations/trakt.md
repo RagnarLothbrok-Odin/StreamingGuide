@@ -9,15 +9,16 @@ Connect Trakt so watch history and scrobbling stay in sync. Steps depend on your
 
 ## Stremio
 
-1. Open [Stremio login](https://www.stremio.com/login) and sign in
-2. Sidebar → **Integrations**
-3. Find **Trakt Scrobbling** → click **Authenticate**
-4. Complete the prompts in the new tab
+1. Open [Stremio login](https://www.stremio.com/login) and sign in.
+2. In your Stremio dashboard, open **Integrations**.
+3. Find **Trakt Scrobbling**, select **Authenticate**, and complete the prompts on Trakt.
+
+Scrobbling sends new playback activity to Trakt. To bring existing Trakt history into Stremio, use the dashboard's [Trakt import option](https://blog.stremio.com/stremio-tech-update-28-trakt-scrobbling-2-way-sync-more/) when available.
 
 ## Nuvio
 
 1. Open Nuvio and sign in with your [Nuvio account](/install/nuvio).
-2. Sidebar → **Settings** → **Trakt**
+2. In **Settings**, look for **Trakt** under **Account Integrations**. Menu labels can vary by device. See the [Nuvio settings reference](https://nuvio.wiki/settings/) if you don't see it.
 3. Follow the on-screen steps to connect your Trakt account.
 
-Same path (**Settings** → **Trakt**) on Android TV and other platforms.
+Check a new playback event in Trakt before relying on sync. If you can't authorize another integration, check the [community app limit](/accounts/trakt).
