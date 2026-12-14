@@ -1,0 +1,36 @@
+name = "streaming-guide-ask"
+main = "src/index.ts"
+compatibility_date = "2026-12-14"
+
+[vars]
+MODEL_MODE = "mock"
+ALLOWED_ORIGINS = "http://localhost:3000,http://127.0.0.1:3000,http://127.0.0.1:4173"
+
+[[ratelimits]]
+name = "CLIENT_LIMIT"
+namespace_id = "723410"
+simple = { limit = 6, period = 60 }
+
+[[ratelimits]]
+name = "SERVICE_LIMIT"
+namespace_id = "723411"
+simple = { limit = 30, period = 60 }
+
+[env.real.vars]
+MODEL_MODE = "real"
+AI_MODEL = "@cf/google/gemma-4-26b-a4b-it"
+ALLOWED_ORIGINS = "http://localhost:3000,http://127.0.0.1:3000,http://127.0.0.1:4173,https://streaming.valhalladev.org"
+
+[env.real.ai]
+binding = "AI"
+remote = true
+
+[[env.real.ratelimits]]
+name = "CLIENT_LIMIT"
+namespace_id = "723412"
+simple = { limit = 6, period = 60 }
+
+[[env.real.ratelimits]]
+name = "SERVICE_LIMIT"
+namespace_id = "723413"
+simple = { limit = 30, period = 60 }

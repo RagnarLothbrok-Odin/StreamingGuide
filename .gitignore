@@ -31,3 +31,8 @@
 
 node_modules/
 
+
+# Ask AI Worker local files
+/worker/.generated/
+/worker/.wrangler/
+/worker/.dev.vars*
