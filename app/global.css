@@ -1,9 +1,21 @@
 @import "tailwindcss";
-@import "fumadocs-ui/css/neutral.css";
+@import "fumadocs-ui/css/dusk.css";
 @import "fumadocs-ui/css/preset.css";
 
 body {
   font-family: system-ui, sans-serif;
+  background-color: var(--color-fd-background);
+  background-image:
+    linear-gradient(rgb(12 13 18 / 88%), rgb(12 13 18 / 88%)),
+    url("/images/guide-background.jpg");
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: cover;
+}
+@supports (background-attachment: fixed) {
+  body {
+    background-attachment: fixed;
+  }
 }
 :where(header, [role="dialog"]) {
   --tw-backdrop-blur: ;
