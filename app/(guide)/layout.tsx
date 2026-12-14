@@ -1,13 +1,13 @@
-import { DocsLayout } from 'fumadocs-ui/layouts/docs';
 import { PageBreadcrumb } from 'fumadocs-ui/layouts/docs/page';
 import Link from 'next/link';
+import { AskLayout } from './ask-layout';
 import './docs.css';
 import type { ReactNode } from 'react';
 import { layoutOptions, tree } from '@/lib/navigation';
 
 export default function GuideLayout({ children }: { children: ReactNode }) {
     return (
-        <DocsLayout
+        <AskLayout
             {...layoutOptions}
             links={[]}
             nav={{
@@ -23,6 +23,6 @@ export default function GuideLayout({ children }: { children: ReactNode }) {
             tree={tree}
         >
             {children}
-        </DocsLayout>
+        </AskLayout>
     );
 }
