@@ -1,31 +1,38 @@
-<div align="center">
+# Streaming Guide
 
-# 🎬 Streaming Guide 🚀
+A step-by-step guide to setting up **Nuvio** or **Stremio**, from choosing a player to checking that your first stream plays. The guide covers account setup, AIOMetadata for catalogs and search, and AIOStreams for finding streams. Both players use the same core addons and guide templates.
 
-  <p>
-    <a href="https://discord.gg/Q3ZhdRJ"><img src="https://img.shields.io/discord/495602800802398212.svg?colorB=5865F2&logo=discord&logoColor=white&style=for-the-badge" alt="Discord"></a>
-    <a href="https://github.com/RagnarLothbrok-Odin/StreamingGuide/stargazers"><img src="https://img.shields.io/github/stars/RagnarLothbrok-Odin/StreamingGuide.svg?style=for-the-badge&color=yellow" alt="Stars"></a>
-    <a href="https://github.com/RagnarLothbrok-Odin/StreamingGuide/network/members"><img src="https://img.shields.io/github/forks/RagnarLothbrok-Odin/StreamingGuide.svg?style=for-the-badge&color=orange" alt="Forks"></a>
-    <a href="https://github.com/RagnarLothbrok-Odin/StreamingGuide/issues"><img src="https://img.shields.io/github/issues/RagnarLothbrok-Odin/StreamingGuide.svg?style=for-the-badge&color=red" alt="Issues"></a>
-    <a href="https://github.com/RagnarLothbrok-Odin/StreamingGuide/blob/main/LICENSE"><img src="https://img.shields.io/github/license/RagnarLothbrok-Odin/StreamingGuide.svg?style=for-the-badge&color=blue" alt="License"></a>
-  </p>
+**[Start the guide](https://streaming.valhalladev.org/overview)**
 
-  <p><em>One guide. Same addons. <strong>Nuvio</strong> · <strong>Stremio</strong>.</em></p>
-</div>
+- [Compare Nuvio and Stremio](https://streaming.valhalladev.org/install/overview) if you’re deciding which app to install.
+- [Troubleshoot your setup](https://streaming.valhalladev.org/troubleshooting/overview) if catalogs, streams, or watch tracking aren’t working as expected.
 
-<h2 id="contributing">Contributing</h2>
+## Preview locally
 
-<p>We welcome contributions to this guide! If you have updates, corrections, or new information to add, please check out our <a href="CONTRIBUTING.md"><strong>Contributing Guidelines</strong></a>.</p>
+The site uses Fumadocs and Next.js. Guide pages live in [`docs/`](docs/) and are written in MDX. Install [Bun](https://bun.sh/) and [Node.js 24](https://nodejs.org/), then run these commands from the repository root.
 
-<h2 id="reporting-bugs-or-requesting-features">Reporting Bugs or Requesting Features</h2>
+```sh
+bun install --frozen-lockfile
+bun run docs:dev
+```
 
-<p>If you encounter any problems with the guide, or if you have a suggestion for a new feature or improvement, please let us know by creating an issue. To make this process easier, we have templates for bug reports and feature requests. Please use the appropriate template when creating your issue:</p>
+Open [http://localhost:3000](http://localhost:3000), or use the URL printed in your terminal.
 
-<ul>
-  <li>Use <a href="https://github.com/RagnarLothbrok-Odin/StreamingGuide/issues/new?assignees=&labels=bug&projects=&template=bug_report.yml&title="><strong>Bug Report</strong></a> for reporting any errors or problems you encounter.</li>
-  <li>Use <a href="https://github.com/RagnarLothbrok-Odin/StreamingGuide/issues/new?assignees=&labels=enhancement&projects=&template=feature_request.yml&title="><strong>Feature Request</strong></a> for suggesting new features or improvements.</li>
-</ul>
+To check the production output locally, build the static site and serve it at [http://127.0.0.1:4173](http://127.0.0.1:4173).
 
-<h2 id="contact">Contact</h2>
+```sh
+bun run docs:build
+bun run docs:preview
+```
 
-<p>If you have any further questions or comments, please feel free to reach out to us. We have a dedicated team of helpers ready to assist you on our Discord server. You can join us by clicking <a href="https://discord.gg/Q3ZhdRJ"><strong>here</strong></a>.</p>
+The build writes to `out/`, which the GitHub Actions workflow publishes to GitHub Pages.
+
+## Contributing and support
+
+- For editing instructions and pull request checks, see [CONTRIBUTING.md](CONTRIBUTING.md).
+- For an outdated step, broken link, or suggestion, [open a GitHub issue](https://github.com/RagnarLothbrok-Odin/StreamingGuide/issues/new/choose) and include the relevant guide page.
+- For setup questions, [join the Discord community](https://discord.gg/Q3ZhdRJ).
+
+## License
+
+[GNU General Public License v3.0 or later](LICENSE).
