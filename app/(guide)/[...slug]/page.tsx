@@ -5,6 +5,8 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { source } from '@/lib/source';
 
+import { PageActions } from '../actions';
+
 interface Props {
     params: Promise<{ slug: string[] }>;
 }
@@ -31,13 +33,17 @@ export default async function GuidePage({ params }: Props) {
         notFound();
     }
     const { body: Content, toc } = await page.data.load();
+    const actions = <PageActions path={page.url} />;
     return (
         <DocsPage
+            breadcrumb={{ enabled: false }}
             editOnGithub={{
                 owner: 'RagnarLothbrok-Odin',
                 repo: 'StreamingGuide',
                 path: `docs/${page.path}`,
             }}
+            tableOfContent={{ header: actions }}
+            tableOfContentPopover={{ enabled: true, header: actions }}
             toc={toc.filter((heading) => heading.depth === 2 || heading.depth === 3)}
         >
             <DocsBody>
