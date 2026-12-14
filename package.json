@@ -21,7 +21,8 @@
     "vitepress": "^2.0.0-alpha.16"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.4.4",
-    "ultracite": "^7.2.3"
+    "@biomejs/biome": "^2.6.11",
+    "ultracite": "^8.3.2",
+    "vue": "^3.5.47"
   }
 }

@@ -1,7 +1,7 @@
 ---
 layout: home
 
-title: 'Streaming Guide'
+title: "Streaming Guide"
 
 hero:
   name: "Streaming Guide"
@@ -20,7 +20,6 @@ hero:
     - theme: alt
       text: Resources
       link: resources/links
-
 
 features:
   - icon: 📱

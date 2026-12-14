@@ -14,12 +14,6 @@
   position: relative;
 }
 
-.tooltip:hover::before,
-.tooltip:hover::after {
-  visibility: visible;
-  opacity: 1;
-}
-
 .tooltip::before {
   position: absolute;
   top: -5em;
@@ -55,6 +49,12 @@
   border-width: 0.375em;
   opacity: 0;
   transition: opacity 0.3s;
+}
+
+.tooltip:hover::before,
+.tooltip:hover::after {
+  visibility: visible;
+  opacity: 1;
 }
 
 .contributors-container {

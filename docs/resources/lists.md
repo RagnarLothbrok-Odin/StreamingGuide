@@ -45,6 +45,7 @@ Although this guide doesn’t provide built-in support for importing Trakt lists
 - [AIOLists](https://aiolists.elfhosted.com/configure)
 
 You can use these addons in a few different ways:
+
 - Add them to AIOMetadata (recommended)
 - Add them to AIOStreams
 - Add them directly to your app

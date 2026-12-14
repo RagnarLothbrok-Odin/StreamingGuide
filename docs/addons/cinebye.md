@@ -15,7 +15,7 @@ description: Configure your Stremio addon list once—after you've installed AIO
 In **2 Options**, enable all three:
 
 - ✅ Remove Cinemeta Search
-- ✅ Remove Cinemeta Catalogs  
+- ✅ Remove Cinemeta Catalogs
 - ✅ Remove Cinemeta Metadata
 
 :::: danger

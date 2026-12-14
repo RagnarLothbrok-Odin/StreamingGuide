@@ -83,7 +83,7 @@ If the output displays `Command failed` or any other error message, there is an 
 
 2. Open GitHub Desktop. The left-hand pane will show the number of changed files.
 3. You can view the changes made to each file. Select one file at a time and fill out the `Summary (required)` field. If needed, provide additional details in the `Description` field. Click on `Commit to the branch you created` to commit your changes.
-4. Now, click on `Push changes to x` *(x being the name of the branch you created)* to upload your changes to GitHub.
+4. Now, click on `Push changes to x` _(x being the name of the branch you created)_ to upload your changes to GitHub.
 
 ::: tip
 If you've committed all the files, well done! Your next step will be to push your changes to GitHub and create a Pull Request.

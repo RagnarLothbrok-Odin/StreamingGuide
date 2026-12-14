@@ -19,7 +19,7 @@ For most users, **Real‑Debrid** offers the best value. If you need multi‑IP,
 
 ## Choose a Provider
 
-Listing every option is nearly impossible. The two main ones are **Real-Debrid** and **Premiumize**, but many others are supported.  
+Listing every option is nearly impossible. The two main ones are **Real-Debrid** and **Premiumize**, but many others are supported.
 
 - Real‑Debrid - [real-debrid.com](https://real-debrid.com/)
 - Premiumize - [premiumize.me](https://www.premiumize.me/)
