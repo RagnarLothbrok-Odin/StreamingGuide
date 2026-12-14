@@ -38,6 +38,19 @@ It requires debrid or Usenet results and excludes P2P, uncached streams, 3D, unk
 
 You can also [download the template file](https://share.valhalladev.org/u/streaming-guide-configuration-template.json?download=true) and select it with the file option in the template importer.
 
+Already using the Streaming Guide template? [Update your existing setup](#update-an-existing-setup).
+
+On ElfHosted, the importer warns that Torrentio is disabled. Choose **Import Anyway** to continue. The importer skips Torrentio and keeps the other available sources.
+
+#### Optional Usenet add-ons
+
+Skip these if you only use debrid. Add one from **Addons → Marketplace** if your Usenet setup needs it.
+
+- **Easynews Search** searches your Easynews account. Enable Easynews under **Services** first.
+- **Newznab** adds an indexer you already use. Enter its API URL and key and select a compatible Usenet service.
+
+Check the [AIOStreams Usenet guide](https://aiostreams.org/guides/usenet/) for service and host requirements.
+
 ### Power user [#power-user]
 
 TamTaro’s **Complete SEL Setup** uses regular expressions to rank releases. Its SELect filters trim crowded result lists while keeping lower-resolution fallbacks when results are scarce. During setup, you can choose how many results to keep, let selected results bypass filters, or set device-specific exclusions.
@@ -75,3 +88,15 @@ Open the **Stremio** install page and choose **Install to Stremio** or **Install
 Copy the **Direct Manifest URL** from the **Stremio** install page and [add it to your Nuvio profile](/install/nuvio#add-an-addon-by-url).
 
 After installing, open a title you know and confirm that it lists streams. If saving gives you an addon or validation error, check the named addon or credential in your configuration. The [upstream setup guide](https://aiostreams.org/configuration/setup/) covers common save and install errors.
+
+## Update an existing setup [#update-an-existing-setup]
+
+Update the saved configuration on the same AIOStreams instance you already use.
+
+1. Open your AIOStreams instance’s configure page in a browser. Select **Sign in** and enter your AIOStreams configuration ID (UUID) and password. Use these same steps whether you watch in Nuvio or Stremio.
+2. Go to **Configuration → Backups → Export**. Keep the backup private. Applying the Streaming Guide template again replaces the add-on list and any settings the template supplies, including filters, sorting and the formatter.
+3. If AIOStreams offers an update for **Streaming Guide**, open it. Otherwise, open **Browse ready-made setups** (called **Use a Template** on some versions) and [import from the same template URL again](#recommended). This also works if you originally imported a JSON file. Check the version on the import screen before continuing.
+4. Confirm your services and credentials, review the proposed setup, then select **Apply setup**. Check your add-ons, reapply any custom settings you want to keep, and select **Save changes** on the existing configuration.
+5. Open a title in Stremio or Nuvio and check that streams still load. Keep your existing install link unless AIOStreams specifically prompts you to reinstall.
+
+See the [AIOStreams setup guide](https://aiostreams.org/configuration/setup/#making-changes) and [template update FAQ](https://aiostreams.org/faq/#your-configuration) for details.
