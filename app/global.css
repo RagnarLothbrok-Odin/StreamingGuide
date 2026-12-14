@@ -20,88 +20,96 @@ body {
 :where(header, [role="dialog"]) {
   --tw-backdrop-blur: ;
 }
+body:has(.guide-home) {
+  background: #101010;
+}
 .guide-home {
-  width: min(100% - 2.5rem, 67rem);
-  padding-block: clamp(2.75rem, 7vw, 6rem) 2rem;
-  margin-inline: auto;
-}
-.guide-home h1 {
-  font-size: clamp(2.25rem, 5vw, 3.625rem);
-  font-weight: 720;
-  line-height: 1.08;
-  letter-spacing: -0.045em;
-}
-.home-intro {
-  margin-block: 0.85rem 2.75rem;
-  font-size: 1.125rem;
-  color: var(--color-fd-muted-foreground);
-}
-.guide-home h2 {
-  margin-bottom: 0.8rem;
-  font-size: 1rem;
-  font-weight: 650;
-}
-.start-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.8rem;
-}
-.start-card {
-  display: block;
-  padding: 1.15rem;
-  background: var(--color-fd-card);
-  border: 1px solid var(--color-fd-border);
-  border-radius: 0.55rem;
-}
-.start-card:is(:hover, :focus-visible) {
-  background: var(--color-fd-accent);
-  border-color: var(--color-fd-primary);
-}
-.start-card-title {
+  --lime: #c5f500;
+  position: relative;
   display: flex;
-  gap: 0.65rem;
   align-items: center;
-  color: var(--color-fd-primary);
+  min-height: calc(100svh - 3.5rem);
+  color: #f7f2e9;
+  border-block: 1px solid var(--lime);
+  isolation: isolate;
 }
-.start-card h3 {
-  font-size: 1rem;
-  font-weight: 680;
-  color: var(--color-fd-foreground);
+.guide-home img {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 76% center;
+  mask-image: linear-gradient(to right, transparent, #0004 40%, black 65%);
 }
-.start-arrow {
-  flex-shrink: 0;
-  margin-left: auto;
+.cover-copy {
+  width: min(46vw, 46rem);
+  padding-block: 4rem;
+  margin-left: 7vw;
 }
-.start-card p {
-  margin-top: 0.55rem;
-  font-size: 0.925rem;
-  line-height: 1.55;
-  color: var(--color-fd-muted-foreground);
+.cover-copy::before {
+  display: block;
+  width: 4rem;
+  height: 2px;
+  margin-bottom: 1.75rem;
+  content: "";
+  background: var(--lime);
 }
-.home-reference {
-  margin-block: 2.6rem 2rem;
+.cover-copy h1 {
+  font-size: min(5.9vw, 5.9rem);
+  font-weight: 720;
+  line-height: 1;
+  letter-spacing: -0.015em;
 }
-.home-reference ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.6rem 1.65rem;
-  font-size: 0.925rem;
-  color: var(--color-fd-primary);
+.cover-copy p {
+  max-width: 23rem;
+  margin-block: 1.5rem 2rem;
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  line-height: 1.5;
+  color: #d6d2ca;
 }
-.home-reference a {
-  text-decoration: underline;
-  text-underline-offset: 0.22em;
+.cover-copy a {
+  display: inline-flex;
+  gap: 2rem;
+  align-items: center;
+  padding: 1rem 1.4rem;
+  font-weight: 650;
+  color: #101010;
+  background: var(--lime);
+  border-radius: 0.25rem;
 }
-.home-footer {
-  display: flex;
-  gap: 1.25rem;
-  padding-block: 1rem;
-  font-size: 0.85rem;
-  color: var(--color-fd-muted-foreground);
-  border-top: 1px solid var(--color-fd-border);
+.cover-copy a:hover {
+  background: #d7ff38;
 }
-.home-footer a:hover {
-  color: var(--color-fd-primary);
+.cover-copy a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -5px;
+}
+@media (max-width: 760px), (max-aspect-ratio: 1 / 1) {
+  .guide-home {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .cover-copy {
+    width: auto;
+    padding: clamp(2.5rem, 7svh, 5rem) 7vw 1rem;
+    margin-left: 0;
+  }
+  .cover-copy h1 {
+    font-size: min(11.3vw, 4.5rem);
+  }
+  .cover-copy p {
+    margin-block: 1rem 1.5rem;
+  }
+  .guide-home img {
+    position: relative;
+    flex: 1;
+    height: 0;
+    min-height: 62vw;
+    object-position: 83% center;
+    mask-image: linear-gradient(transparent, black 28%);
+  }
 }
 article .prose {
   max-inline-size: 70ch;
@@ -111,35 +119,6 @@ article .prose :where(h1, h2, h3, h4) {
   scroll-margin-top: 8rem;
 }
 @media (max-width: 680px) {
-  .start-grid {
-    grid-template-columns: 1fr;
-  }
-  .home-intro {
-    margin-bottom: 1.8rem;
-  }
-  .home-reference ul {
-    display: grid;
-  }
-}
-.home-contributors {
-  margin-bottom: 1.75rem;
-}
-.home-contributors ul {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-.home-contributors img {
-  border-radius: 50%;
-}
-
-@media (max-width: 680px) {
-  .guide-home {
-    padding-top: 2rem;
-  }
-  .start-card {
-    padding: 0.95rem;
-  }
   article .prose :where(h2, h3) {
     margin-top: 1.65em;
   }
