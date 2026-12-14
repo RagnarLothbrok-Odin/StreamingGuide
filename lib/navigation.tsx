@@ -16,7 +16,7 @@ const groups = [
         'Accounts',
         [
             ['Debrid', '/accounts/debrid'],
-            ['Trakt (optional)', '/accounts/trakt'],
+            ['Trackers', '/accounts/trackers'],
             ['TMDB', '/accounts/tmdb'],
             ['TVDB', '/accounts/tvdb'],
             ['MDBList', '/accounts/mdblist'],
