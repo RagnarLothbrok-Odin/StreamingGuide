@@ -5,13 +5,18 @@ description: Import the AIOMetadata configuration and set up catalogs and search
 
 # AIOMetadata Addon
 
-AIOMetadata supplies the rows you browse, the titles you find in search, and the details you see when you open a title. Start with the guide’s prebuilt configuration, then choose which catalogs and artwork providers to use.
+AIOMetadata supplies the rows you browse, the titles you find in search, and the details you see when you open a title. We recommend [TamTaro’s AIOMetadata configuration](https://github.com/Tam-Taro/SEL-Filtering-and-Sorting/tree/main?tab=readme-ov-file#%EF%B8%8F-whats-included-for-aiometadata) for both players. It works with either AIOStreams preset.
 
 ## Install and Configure
 
 ### 1) Download Prebuilt Config [#_1-download-prebuilt-config]
 
-[Download the AIOMetadata config](https://share.valhalladev.org/u/aiometadata-config.json?download=true)
+Save one JSON file. Both versions include movies and TV.
+
+- [With anime catalogues](https://raw.githubusercontent.com/Tam-Taro/SEL-Filtering-and-Sorting/refs/heads/main/AIOMetadata%20Configs/Tamtaro-aiometadata-config-with-anime.json)
+- [Without anime catalogues](https://raw.githubusercontent.com/Tam-Taro/SEL-Filtering-and-Sorting/refs/heads/main/AIOMetadata%20Configs/Tamtaro-aiometadata-config-without-anime.json)
+
+If the file opens as text, use **Save As** and keep the `.json` extension.
 
 ### 2) Open the Instance [#_2-open-the-instance]
 
@@ -23,7 +28,7 @@ If you already use AIOMetadata, export a backup first. Then open **Configuration
 
 ### 4) Add API Keys [#_4-add-api-keys]
 
-Open **Integrations** and check which keys your setup needs.
+Open **Integrations**. TamTaro uses TMDB, TVDB and MDBList. Check what your host provides, add any missing credentials and use **Test All Keys**. If you keep AI Search enabled, add a Gemini key too.
 
 - **TMDB**: use the instance default if provided, or paste your [TMDB API key](/accounts/tmdb#get-your-api-key) into the API Key field.
 - **TVDB**: needed if your configuration uses TheTVDB and the instance requires you to supply a key. See [TheTVDB access options](/accounts/tvdb).
@@ -35,7 +40,7 @@ Open **Integrations** and check which keys your setup needs.
 
 Under **Catalogs**, drag rows into the order you want. Use the eye icon to hide a catalog.
 
-Save catalog changes and check your app. If the catalog list still shows the old setup after refreshing, reinstall AIOMetadata from its current manifest and remove any duplicate copy. See [Lists](/resources/lists) to add MDBList or Trakt catalogs.
+Save catalog changes and check your app. After changing catalogs, reinstall AIOMetadata from the current manifest and remove any duplicate copy. See [Lists](/resources/lists) to add MDBList or Trakt catalogs.
 
 ### 5) Save and Install [#_5-save-and-install]
 
