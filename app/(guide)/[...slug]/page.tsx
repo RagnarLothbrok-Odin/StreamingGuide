@@ -1,4 +1,5 @@
 import { Callout } from 'fumadocs-ui/components/callout';
+import { ImageZoom } from 'fumadocs-ui/components/image-zoom';
 import defaultMdxComponents from 'fumadocs-ui/mdx';
 import { DocsBody, DocsPage } from 'fumadocs-ui/page';
 import type { Metadata } from 'next';
@@ -7,6 +8,22 @@ import { BuildSetup, PresetPicker } from '@/components/setup';
 import { source } from '@/lib/source';
 
 import { PageActions } from '../actions';
+
+function GuideImage({ src, alt, title, width, height }: React.ComponentProps<'img'>) {
+    if (!src || src instanceof Blob) {
+        return null;
+    }
+    return (
+        <ImageZoom
+            alt={alt ?? ''}
+            caption={title ?? alt}
+            className="rounded-lg"
+            height={height}
+            src={src}
+            width={width}
+        />
+    );
+}
 
 interface Props {
     params: Promise<{ slug: string[] }>;
@@ -49,7 +66,13 @@ export default async function GuidePage({ params }: Props) {
         >
             <DocsBody>
                 <Content
-                    components={{ ...defaultMdxComponents, BuildSetup, Callout, PresetPicker }}
+                    components={{
+                        ...defaultMdxComponents,
+                        img: GuideImage,
+                        BuildSetup,
+                        Callout,
+                        PresetPicker,
+                    }}
                 />
             </DocsBody>
         </DocsPage>
