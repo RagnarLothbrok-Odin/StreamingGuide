@@ -1,25 +1,21 @@
 ---
 title: TMDB Account
-description: Step-by-step guide to create your TMDB account
+description: Choose the right TMDB credential for AIOMetadata or AIOStreams.
 ---
 
 # TMDB Account
 
-TMDB provides rich movie/TV metadata used by AIOMetadata and improves title matching in search.
+AIOMetadata uses TMDB for title and episode details. AIOStreams can use it to match titles and release years. Check whether your instance already provides access before requesting a key.
 
 ## Create Your Account
 
-- Open: [TMDB signup](https://www.themoviedb.org/signup)
-- Complete the sign‑up and verify email
+[Create a TMDB account](https://www.themoviedb.org/signup) and verify your email.
 
 ## Get Your API Key
 
-1. Visit your [settings page](https://www.themoviedb.org/settings/api)
-2. Request an API key if you haven't already. TMDB shows an **API Key** and an **API Read Access Token** in the API settings.
-3. In AIOMetadata, use the **API Key** for the TMDB API Key field if the instance asks for one. In AIOStreams, use either credential in its matching field if the instance doesn't already provide one.
+Request API access in [TMDB settings](https://www.themoviedb.org/settings/api). The settings show two credentials.
 
-<Callout type="idea" title="Why TMDB?">
+- **AIOMetadata:** Use the **API Key** in the TMDB API Key field.
+- **AIOStreams:** Use the **API Key** or **API Read Access Token** in the matching settings if your instance asks for one.
 
-TMDB supplies title and episode metadata for AIOMetadata. AIOStreams uses it for features such as title and year matching. See the [TMDB authentication reference](https://developer.themoviedb.org/v4/docs/authentication-application) for the two credential formats.
-
-</Callout>
+See the [TMDB authentication reference](https://developer.themoviedb.org/v4/docs/authentication-application) for the credential formats.
