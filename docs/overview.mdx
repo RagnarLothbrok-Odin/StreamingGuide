@@ -1,27 +1,23 @@
 ---
-title: Introduction
-description: Complete guide to setting up Nuvio or Stremio with the same addons, from accounts to addon configuration
+title: Setup Guide
+description: Set up Stremio or Nuvio, install the guide’s addons, and check that playback works.
 ---
 
 # Setup Guide
 
-Welcome. This guide gets you to a fast, reliable setup on **Nuvio** or **Stremio**. Pick one app; the addons are the same.
-
-<Callout type="idea" title="Same addons">
-
-Both apps use the same core addons. Pick your app, create the accounts your setup needs, and follow the install steps for your app.
-
-</Callout>
+Use this guide to set up **Stremio** or **Nuvio**. Both use the same two core addons. AIOMetadata supplies catalogs and search, and AIOStreams finds streams for the titles you choose.
 
 ## What you'll do [#what-you-ll-do]
 
-- **Install your app** → [Nuvio](/install/nuvio) · [Stremio](/install/stremio)
-- **Accounts** - Debrid, TMDB, TVDB, etc. (for addons)
-- **Core addons** - Install the same set for discovery, metadata, and streaming
-- **Configuration** - Import copy‑paste configs for filters and formatting
+1. **Choose and install your player.** Compare [Stremio and Nuvio](/install/overview), or go straight to the [Apple TV instructions](/install/nuvio#apple-tv-community-fork).
+2. **Set up the accounts you need.** Start with the [debrid provider guide](/accounts/debrid) if you plan to use debrid. The addon pages explain when your instance needs a metadata key and which accounts are optional.
+3. **Install [AIOMetadata](/addons/aiometadata).** Import the guide’s configuration, then open a catalog and check that title details load.
+4. **Install [AIOStreams](/addons/aiostreams).** Import the guide’s template, connect your services, and try playing a title in your app.
 
-<Callout type="warn" title="About preferences">
+## After playback works
 
-This guide reflects an everyday setup that prioritizes quality and speed. Preferences differ; you can always diverge once you understand the moving parts.
+- [Connect a tracker](/preparations/trakt) if you want to record your watch history.
+- [Add lists as catalogs](/resources/lists) if you want more rows to browse.
+- Adjust [Filters](/configuration/filters) to change which streams appear or [Formatter](/configuration/formatter) to change how they’re displayed.
 
-</Callout>
+If you get stuck, use [Troubleshooting](/troubleshooting/overview) to find the next check based on what you see in your player.
