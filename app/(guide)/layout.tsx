@@ -4,7 +4,7 @@ import { layoutOptions, tree } from '@/lib/navigation';
 
 export default function GuideLayout({ children }: { children: ReactNode }) {
     return (
-        <DocsLayout {...layoutOptions} sidebar={{ collapsible: false }} tree={tree}>
+        <DocsLayout {...layoutOptions} links={[]} sidebar={{ collapsible: false }} tree={tree}>
             {children}
         </DocsLayout>
     );
