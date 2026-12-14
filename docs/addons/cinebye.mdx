@@ -5,7 +5,7 @@ description: Back up your Stremio addons and optionally hide duplicate Cinemeta 
 
 # Cinebye (Optional, Stremio Only)
 
-Keep Cinemeta and OpenSubtitles installed during setup. If AIOMetadata and AIOStreams work and you want fewer duplicate results, Cinebye can hide parts of Cinemeta.
+Use Cinebye only if you’re on Stremio and want to hide duplicate catalog rows or search results from Cinemeta. Keep Cinemeta and OpenSubtitles installed during setup. Wait until AIOMetadata and AIOStreams are working before making changes.
 
 ## 1. Back up your addon settings [#_1-back-up-your-addon-settings]
 
@@ -15,10 +15,13 @@ If you use it, authenticate on the Cinebye site, select **Download Backup**, and
 
 ## 2. Change one option at a time [#_2-change-one-option-at-a-time]
 
-Start with **Remove Cinemeta Catalogs** if your home rows are duplicated, or **Remove Cinemeta Search** if search results are duplicated. Leave **Remove Cinemeta Metadata** off so Cinemeta can still provide title and episode details.
+- **Duplicate rows on Home:** turn on **Remove Cinemeta Catalogs**.
+- **Duplicate titles in search:** turn on **Remove Cinemeta Search**.
+
+Leave **Remove Cinemeta Metadata** off so Cinemeta can still provide title and episode details.
 
 Select **Sync to Stremio**, then check the device you normally watch on. Verify search, the Discover tab, and episode playback before changing another option.
 
 ## 3. Restore Cinebye changes if needed [#_3-restore-cinebye-changes-if-needed]
 
-Use **Reset Cinemeta** to restore its default features, or load your backup under **Restore** and select **Restore Configuration** to recover your earlier addon setup. Check Stremio again after restoring.
+To turn Cinemeta’s default features back on, select **Reset Cinemeta**. To recover your earlier addon setup, load your backup under **Restore**, then select **Restore Configuration**. Open Stremio and check search, catalogs, and playback again.
