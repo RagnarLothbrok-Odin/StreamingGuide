@@ -3,6 +3,7 @@ import type { BaseLayoutProps } from 'fumadocs-ui/layouts/shared';
 import Image from 'next/image';
 
 const groups = [
+    ['Getting started', [['Setup guide', '/overview']]],
     [
         'Install your app',
         [
@@ -11,7 +12,6 @@ const groups = [
             ['Nuvio', '/install/nuvio'],
         ],
     ],
-    ['Getting started', [['Setup guide', '/overview']]],
     [
         'Accounts',
         [
