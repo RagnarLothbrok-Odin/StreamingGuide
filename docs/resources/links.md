@@ -26,6 +26,11 @@ A curated set of official pages and tools used in this guide.
 
 - [Nuvio downloads](https://nuvio.tv/)
 - [NuvioTV](https://github.com/NuvioMedia/NuvioTV)
+- [BobSupra's NuvioTVOS community fork](https://github.com/bobsupra/NuvioTVOS)
+- [NuvioTVOS guide](https://bobsupra.github.io/NuvioTVOS/)
+- [Nuvio Arc for Android TV](https://github.com/ysosrs123/NuvioTV-Fork)
+- [Nuvio Enhanced for iOS and Android](https://github.com/luqmanfadlli/NuvioMobile-Enhanced)
+- [r/NuvioForks](https://www.reddit.com/r/NuvioForks/)
 - [Nuvio Addons dashboard](https://nuvio.tv/account/addons)
 - [Discord](https://discord.gg/KVgDTjhA4H)
 
