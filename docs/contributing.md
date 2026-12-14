@@ -14,7 +14,7 @@ For ease of managing your contributions, we recommend using [GitHub Desktop](htt
 
 Follow these steps to fork the repository, clone it, create a new branch, and set up your local development environment:
 
-1. Go to the GitHub page of the project [by clicking here](https://github.com/RagnarLothbrok-Odin/StremioGuide)
+1. Go to the GitHub page of the project [by clicking here](https://github.com/RagnarLothbrok-Odin/StreamingGuide)
 2. Click on `Fork` in the top right corner. This will create a copy of the repository in your GitHub account
 3. Open [GitHub Desktop](https://desktop.github.com/).
 4. In the top menu of GitHub Desktop, navigate to `File` > `Clone Repository...`.
@@ -26,7 +26,7 @@ Follow these steps to fork the repository, clone it, create a new branch, and se
 The main branch is a protected branch. As such, direct editing is not allowed. Always create a new branch for your changes.
 :::
 
-8. Navigate to the `StremioGuide` directory in your local environment.
+8. Navigate to the `StreamingGuide` directory in your local environment.
 9. Open the project in an Integrated Development Environment (IDE) of your choice. We recommend [Visual Studio Code](https://code.visualstudio.com/), a feature-rich, free IDE.
 
 ## Setting Up the Development Environment
@@ -99,7 +99,7 @@ Follow these steps to create a pull request to propose merging your changes into
 4. Ensure the base repository is `base: main` and the head repository is `<your_username>/<your_branch_name>`.
 5. Review your changes and fill out the form with a clear description of what you changed and why.
 6. Click on `Create pull request`.
-7. After you submit your pull request, GitHub Actions will attempt to build your changes to detect any issues. If there are no issues, a repository contributor will review your changes and either merge them or request further changes.
+7. A maintainer will review the pull request. The deployment workflow builds the site after changes reach `main`, so include the result of your local `bun run docs:build` check in the pull request.
 
 ## What Can You Contribute?
 

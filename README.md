@@ -4,10 +4,10 @@
 
   <p>
     <a href="https://discord.gg/Q3ZhdRJ"><img src="https://img.shields.io/discord/495602800802398212.svg?colorB=5865F2&logo=discord&logoColor=white&style=for-the-badge" alt="Discord"></a>
-    <a href="https://github.com/RagnarLothbrok-Odin/StremioGuide/stargazers"><img src="https://img.shields.io/github/stars/RagnarLothbrok-Odin/StremioGuide.svg?style=for-the-badge&color=yellow" alt="Stars"></a>
-    <a href="https://github.com/RagnarLothbrok-Odin/StremioGuide/network/members"><img src="https://img.shields.io/github/forks/RagnarLothbrok-Odin/StremioGuide.svg?style=for-the-badge&color=orange" alt="Forks"></a>
-    <a href="https://github.com/RagnarLothbrok-Odin/StremioGuide/issues"><img src="https://img.shields.io/github/issues/RagnarLothbrok-Odin/StremioGuide.svg?style=for-the-badge&color=red" alt="Issues"></a>
-    <a href="https://github.com/RagnarLothbrok-Odin/StremioGuide/blob/main/LICENSE"><img src="https://img.shields.io/github/license/RagnarLothbrok-Odin/StremioGuide.svg?style=for-the-badge&color=blue" alt="License"></a>
+    <a href="https://github.com/RagnarLothbrok-Odin/StreamingGuide/stargazers"><img src="https://img.shields.io/github/stars/RagnarLothbrok-Odin/StreamingGuide.svg?style=for-the-badge&color=yellow" alt="Stars"></a>
+    <a href="https://github.com/RagnarLothbrok-Odin/StreamingGuide/network/members"><img src="https://img.shields.io/github/forks/RagnarLothbrok-Odin/StreamingGuide.svg?style=for-the-badge&color=orange" alt="Forks"></a>
+    <a href="https://github.com/RagnarLothbrok-Odin/StreamingGuide/issues"><img src="https://img.shields.io/github/issues/RagnarLothbrok-Odin/StreamingGuide.svg?style=for-the-badge&color=red" alt="Issues"></a>
+    <a href="https://github.com/RagnarLothbrok-Odin/StreamingGuide/blob/main/LICENSE"><img src="https://img.shields.io/github/license/RagnarLothbrok-Odin/StreamingGuide.svg?style=for-the-badge&color=blue" alt="License"></a>
     <a href="#"><img src="https://img.shields.io/badge/Made%20with-vitepress-8877ff?style=for-the-badge&logo=vitepress&logoColor=white" alt="Made with VitePress"></a>
   </p>
 
@@ -23,8 +23,8 @@
 <p>If you encounter any problems with the guide, or if you have a suggestion for a new feature or improvement, please let us know by creating an issue. To make this process easier, we have templates for bug reports and feature requests. Please use the appropriate template when creating your issue:</p>
 
 <ul>
-  <li>Use <a href="https://github.com/RagnarLothbrok-Odin/StremioGuide/issues/new?assignees=&labels=bug&projects=&template=bug_report.yml&title="><strong>Bug Report</strong></a> for reporting any errors or problems you encounter.</li>
-  <li>Use <a href="https://github.com/RagnarLothbrok-Odin/StremioGuide/issues/new?assignees=&labels=enhancement&projects=&template=feature_request.yml&title="><strong>Feature Request</strong></a> for suggesting new features or improvements.</li>
+  <li>Use <a href="https://github.com/RagnarLothbrok-Odin/StreamingGuide/issues/new?assignees=&labels=bug&projects=&template=bug_report.yml&title="><strong>Bug Report</strong></a> for reporting any errors or problems you encounter.</li>
+  <li>Use <a href="https://github.com/RagnarLothbrok-Odin/StreamingGuide/issues/new?assignees=&labels=enhancement&projects=&template=feature_request.yml&title="><strong>Feature Request</strong></a> for suggesting new features or improvements.</li>
 </ul>
 
 <h2 id="contact">Contact</h2>

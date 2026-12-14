@@ -3,7 +3,7 @@
   "configVersion": 0,
   "workspaces": {
     "": {
-      "name": "stremioguide",
+      "name": "streaming-guide",
       "dependencies": {
         "vitepress": "^2.0.0-alpha.16",
       },

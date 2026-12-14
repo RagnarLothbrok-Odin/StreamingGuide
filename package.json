@@ -4,10 +4,10 @@
   "description": "One guide. Same addons. Nuvio · Stremio.",
   "license": "GPL-3.0-or-later",
   "author": "Ragnar Lothbrok <ragnarlothbrokjr@proton.me>",
-  "homepage": "https://github.com/RagnarLothbrok-Odin/StremioGuide#readme",
-  "repository": "https://github.com/RagnarLothbrok-Odin/StremioGuide.git",
+  "homepage": "https://github.com/RagnarLothbrok-Odin/StreamingGuide#readme",
+  "repository": "https://github.com/RagnarLothbrok-Odin/StreamingGuide.git",
   "bugs": {
-    "url": "https://github.com/RagnarLothbrok-Odin/StremioGuide/issues"
+    "url": "https://github.com/RagnarLothbrok-Odin/StreamingGuide/issues"
   },
   "type": "module",
   "scripts": {

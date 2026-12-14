@@ -9,6 +9,7 @@ export default defineConfig({
 
     lastUpdated: true,
     cleanUrls: true,
+    sitemap: { hostname: 'https://streaming.valhalladev.org' },
 
     head: [
         ['link', { rel: 'icon', sizes: 'any', href: '/favicon.ico' }],
@@ -59,7 +60,7 @@ export default defineConfig({
         outline: [2, 3],
 
         editLink: {
-            pattern: 'https://github.com/RagnarLothbrok-Odin/StremioGuide/edit/main/docs/:path',
+            pattern: 'https://github.com/RagnarLothbrok-Odin/StreamingGuide/edit/main/docs/:path',
             text: 'Edit this page on GitHub',
         },
 
@@ -117,7 +118,7 @@ export default defineConfig({
                     { text: 'AIOMetadata', link: '/addons/aiometadata' },
                     { text: 'AIOStreams', link: '/addons/aiostreams' },
                     { text: 'Trakt (optional)', link: '/preparations/trakt' },
-                    { text: 'Cinebye (Stremio only)', link: '/addons/cinebye' },
+                    { text: 'Cinebye (optional, Stremio only)', link: '/addons/cinebye' },
                 ],
             },
             {
