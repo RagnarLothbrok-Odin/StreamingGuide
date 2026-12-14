@@ -8,7 +8,7 @@ description: Complete guide to setting up Nuvio or Stremio with the same addons,
 Welcome. This guide gets you to a fast, reliable setup on **Nuvio** or **Stremio**. Pick one app; the addons are the same.
 
 :::: tip Same addons
-All three apps use the same addons. You pick one app, create the accounts that app needs, then follow the same addon setup.
+Both apps use the same core addons. Pick your app, create the accounts your setup needs, and follow the install steps for your app.
 ::::
 
 ## What you'll do

@@ -69,6 +69,5 @@ Return to the save icon (💾) and click **Install**. Choose any method (e.g., *
 
 #### Nuvio
 
-1. Return to the save icon (💾) and click **Install**. Copy the URL shown.
-2. Open your [Nuvio addons page](https://nuvioapp.space/account?tab=addons) (sign in with your [Nuvio account](/install/nuvio) if needed).
-3. Click **Add Addon** (in the **Addons** section), paste the URL, set the name (e.g. **AIOStreams**), then click **Save**.
+1. Copy the HTTPS manifest URL from the install options.
+2. [Add it to your Nuvio profile](/install/nuvio#add-an-addon-by-url).

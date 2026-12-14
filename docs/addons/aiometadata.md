@@ -48,6 +48,6 @@ Click **Install** and choose any method (e.g. **Stremio Web**). Confirm to add A
 
 #### Nuvio
 
-1. Scroll down and copy your **Install URL**.
-2. Open your [Nuvio addons page](https://nuvioapp.space/account?tab=addons) (sign in with your [Nuvio account](/install/nuvio) if needed).
-3. Click **Add Addon** (in the **Addons** section), paste the URL, set the name (e.g. **AIOMetadata**), then click **Save**.
+1. Copy the HTTPS manifest URL from the install options.
+2. [Add it to your Nuvio profile](/install/nuvio#add-an-addon-by-url).
+3. Move AIOMetadata above other metadata addons so Nuvio uses it first.

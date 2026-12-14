@@ -24,13 +24,13 @@ hero:
 features:
   - icon: 📱
     title: Pick Your App
-    details: Use Nuvio (Android/iOS) or Stremio (all platforms). Same addons work everywhere.
+    details: Choose Nuvio or Stremio based on your device and the playback features you need.
   - icon: ⚡
     title: Fast, High‑Quality Streams
     details: Practical defaults that prioritize cached, high‑quality sources for smooth playback.
   - icon: 🧭
     title: One Linear Guide
-    details: From accounts to addons to formatting-one path for all three apps.
+    details: Follow the same core setup for Nuvio and Stremio, with separate installation steps.
   - icon: 🧰
     title: Copy‑Paste Configs
     details: Prebuilt configurations and templates you can import and tweak in seconds.

@@ -1,32 +1,28 @@
 ---
 title: Install Nuvio
-description: How to install Nuvio on Android and iOS
+description: Install Nuvio on a supported phone, computer, or TV and set up your profile
 ---
 
 # Install Nuvio
 
-[Nuvio](https://nuvioapp.space/) is a media player for **Android** and **iOS**.
+[Nuvio](https://nuvio.tv/) is a media player for phones, computers, and TVs. Use **Get Nuvio** on the official site to pick your device.
 
-## Android
+## 1. Install the app
 
-### 1. Install the app
+- **Android phone or tablet:** Use the Android download on the official site or the [Nuvio Mobile releases](https://github.com/NuvioMedia/NuvioMobile/releases).
+- **iPhone or iPad:** Check the iOS section of the official site for the current install option and TestFlight availability.
+- **Android TV:** Use the TV download on the official site or the [NuvioTV releases](https://github.com/NuvioMedia/NuvioTV/releases).
+- **Desktop or smart TV:** Choose your operating system or TV platform on the official site and follow its install instructions.
 
-- **Android TV:** [NuvioTV releases](https://github.com/tapframe/NuvioTV/releases) - download the latest APK and install on your device.
-- **Android mobile:** [NuvioMobile releases](https://github.com/tapframe/NuvioMobile/releases) - download the latest APK and install on your device.
+## 2. Sign in and select a profile
 
-### 2. Create your Nuvio account
+Open [Nuvio Account](https://nuvio.tv/account) to create an account or sign in. Use the same account and profile in your app and on the website so your addons sync across devices.
 
-- Go to [Nuvio sign up](https://nuvioapp.space/account/signup) and follow the account creation steps.
+## Add an addon by URL
 
-### 3. Prepare your account (addons page)
+When this guide asks you to add an addon, copy its full HTTPS manifest URL ending in `/manifest.json`. Paste it into **Add Addon** on the [Nuvio Addons dashboard](https://nuvio.tv/account/addons), or in the app under **Settings → Content & Discovery → Addons**. Confirm the install and check that it appears on your active profile.
 
-- Open the [Addons](https://nuvioapp.space/account?tab=addons) tab on Nuvio’s site.
-- Remove `Cinemeta` and `OpenSubtitles v3` - this guide provides a metadata and subtitle provider.
-- Keep this tab open; you’ll return here to install addons in the final steps.
-
-:::: tip Profiles
-Nuvio supports multiple profiles (default: “Profile 1”). You can rename or add more later in settings.
-::::
+Keep your current metadata and subtitle addons during setup. Once AIOMetadata is working, you can put it above the default metadata addon and disable duplicate catalogs if needed.
 
 ## Next step
 

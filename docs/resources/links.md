@@ -24,8 +24,9 @@ A curated set of official pages and tools used in this guide.
 
 ### Nuvio
 
-- [Nuvio](https://nuvioapp.space/)
-- [NuvioTV](https://github.com/tapframe/NuvioTV)
+- [Nuvio downloads](https://nuvio.tv/)
+- [NuvioTV](https://github.com/NuvioMedia/NuvioTV)
+- [Nuvio Addons dashboard](https://nuvio.tv/account/addons)
 - [Discord](https://discord.gg/KVgDTjhA4H)
 
 ### Addons
