@@ -1,13 +1,21 @@
 ---
-title: Connect Trakt
-description: Connect Trakt for watch history and scrobbling with Stremio or Nuvio
+title: Connect Tracker
+description: Set up Trakt, SIMKL, or MDBList watch tracking in Stremio or Nuvio.
 ---
 
-# Connect Trakt
+# Connect Tracker
 
 Connect your player to Trakt to report what you watch. This is called **scrobbling**. If you want Trakt lists as browseable rows in your player, see [Lists](/resources/lists).
 
+| Tracker | Stremio | Nuvio |
+| --- | --- | --- |
+| Trakt | Built-in account integration | Built into Nuvio |
+| SIMKL | Tracking addon | Built into Nuvio |
+| MDBList | Third-party tracking addon | Built into Nuvio for watch status and lists |
+
 ## Stremio
+
+### Trakt
 
 1. Open [Stremio login](https://www.stremio.com/login) and sign in.
 2. In your Stremio dashboard, open **Integrations**.
@@ -15,12 +23,23 @@ Connect your player to Trakt to report what you watch. This is called **scrobbli
 
 Scrobbling sends new playback activity to Trakt. To bring existing Trakt history into Stremio, use the dashboard's [Trakt import option](https://blog.stremio.com/stremio-tech-update-28-trakt-scrobbling-2-way-sync-more/) when available.
 
+### SIMKL and MDBList
+
+- **SIMKL:** Choose a scrobbling addon from [SIMKL’s Stremio addon directory](https://simkl.com/apps/stremio/). Connect your SIMKL account and follow the addon’s install steps.
+- **MDBList:** [MyTrakt Sync](https://mytrakt.elfhosted.com/) offers MDBList tracking through a third-party addon. Connect MDBList there and follow its Stremio setup steps.
+
+When installing a [Stremio tracking addon](https://blog.stremio.com/new-addon-type-tracking-addons/), review the data-sharing consent prompt before enabling it.
+
 ## Nuvio
 
-1. Open Nuvio and sign in with your [Nuvio account](/install/nuvio).
-2. In **Settings**, look for **Trakt** under **Account Integrations**. Menu labels can vary by device. See the [Nuvio settings reference](https://nuvio.wiki/settings/) if you don't see it.
-3. Follow the on-screen steps to connect your Trakt account.
+Open **Settings → Account Integrations**, choose your tracker, and follow the connection prompts:
+
+- **Trakt** syncs watch progress and history and can provide lists.
+- **SIMKL** tracks anime, TV, and movies.
+- **MDBList** syncs watch status, watchlists, and custom lists.
+
+Menu labels and availability can vary by device or fork. See the [Nuvio integrations guide](https://nuvio.wiki/integrations/) if you don’t see your tracker.
 
 ## Check that it works
 
-Play something in the app you connected, then check for new activity in Trakt. If you can’t authorize another integration, check the [community app limit](/accounts/trakt). If playback still doesn’t show up, see [Trakt troubleshooting](/troubleshooting/overview#scrobbling).
+Play something in the app you connected, then check for new activity in your tracker. For Trakt, if you can’t authorize another integration, check the [community app limit](/accounts/trakt). If playback still doesn’t show up, see [Trakt troubleshooting](/troubleshooting/overview#scrobbling).

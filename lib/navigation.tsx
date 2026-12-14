@@ -29,7 +29,7 @@ const groups = [
         [
             ['AIOMetadata', '/addons/aiometadata'],
             ['AIOStreams', '/addons/aiostreams'],
-            ['Connect Trakt', '/preparations/trakt'],
+            ['Connect Tracker', '/preparations/trakt'],
             ['Cinebye (optional)', '/addons/cinebye'],
         ],
     ],
