@@ -118,7 +118,7 @@ export function BuildSetup() {
                 {device === 'Apple TV' &&
                     'Nuvio on Apple TV requires sideloading the community build. '}
                 {advanced
-                    ? 'Complete SEL requires TMDB and TVDB credentials. You may need to relax its filters.'
+                    ? 'Complete SEL requires TMDB and TVDB credentials. You can adjust how many results it keeps.'
                     : 'The default AIOStreams preset requires debrid or Usenet.'}
             </p>
         </div>
@@ -130,14 +130,14 @@ const presets = [
         id: 'recommended',
         name: 'Streaming Guide',
         label: 'Recommended',
-        detail: 'Ranks by resolution and quality. Keeps more release variants for debrid and Usenet.',
+        detail: 'Ranks results by resolution and quality for debrid and Usenet.',
         requirement: 'Cached results only',
     },
     {
         id: 'power-user',
         name: 'Complete SEL',
         label: 'Power user',
-        detail: 'Favours high-quality releases with stricter rules. May hide files your device plays well.',
+        detail: 'Ranks releases with regex and adjusts how many results it keeps based on what’s available.',
         requirement: 'TMDB and TVDB required',
     },
 ];
