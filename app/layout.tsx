@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     description: 'Set up Stremio or Nuvio with account, addon, and configuration guides.',
     icons: { icon: { url: '/logo.png?v=2', type: 'image/png', sizes: '256x256' } },
     openGraph: { type: 'website', siteName: 'Streaming Guide', images: ['/logo.png'] },
+    twitter: { card: 'summary' },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
