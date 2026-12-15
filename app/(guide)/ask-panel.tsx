@@ -7,7 +7,7 @@ import { useCallback, useEffect, useEffectEvent, useRef, useState } from 'react'
 import Markdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import type { AskEvent, Citation } from '@/lib/ask-stream';
-import { QUESTION_LIMIT, readLines } from '@/lib/ask-stream';
+import { ASK_HISTORY_LIMIT, QUESTION_LIMIT, readLines } from '@/lib/ask-stream';
 
 interface Turn {
     answer: string;
@@ -124,7 +124,13 @@ export function AskPanel({
             let errorMessage = ERROR;
             try {
                 const response = await fetch(endpoint, {
-                    body: JSON.stringify({ question: text }),
+                    body: JSON.stringify({
+                        question: text,
+                        history: turns
+                            .filter((turn) => turn.answer && !turn.error)
+                            .slice(-ASK_HISTORY_LIMIT)
+                            .map((turn) => turn.question),
+                    }),
                     headers: { 'Content-Type': 'application/json' },
                     method: 'POST',
                     signal: AbortSignal.any([controller.signal, AbortSignal.timeout(40_000)]),
@@ -168,7 +174,7 @@ export function AskPanel({
                 }
             }
         },
-        [endpoint, question]
+        [endpoint, question, turns]
     );
 
     const cancel = useCallback(
@@ -203,8 +209,7 @@ export function AskPanel({
             <section aria-label="Conversation" className="ask-log" ref={log} tabIndex={0}>
                 {!turns.length && (
                     <p className="ask-hint">
-                        Ask a question about the Streaming Guide. Each question is answered on its
-                        own.
+                        Ask a question about the Streaming Guide or follow up on a recent question.
                     </p>
                 )}
                 {turns.map((turn, index) => (
