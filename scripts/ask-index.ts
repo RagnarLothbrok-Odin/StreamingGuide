@@ -8,6 +8,7 @@ interface SearchRecord {
 }
 
 interface Section {
+    description: string;
     href: string;
     page: string;
     text: string;
@@ -27,6 +28,7 @@ for (const record of Object.values(data.docs.docs)) {
     const { content, page_id: path, type, url } = record;
     if (type === 'page' || type === 'heading') {
         sections.set(url, {
+            description: '',
             href: url,
             page: sections.get(path)?.page ?? content,
             text: '',
@@ -39,7 +41,12 @@ for (const record of Object.values(data.docs.docs)) {
         }
     }
 }
-const index = [...sections.values()].filter(({ text }) => text.trim());
+const index = [...sections.values()]
+    .filter(({ text }) => text.trim())
+    .map((section) => ({
+        ...section,
+        description: sections.get(section.href.split('#')[0])?.text ?? '',
+    }));
 if (!index.length) {
     throw new Error('The guide index is empty.');
 }

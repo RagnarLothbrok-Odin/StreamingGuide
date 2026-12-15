@@ -1,4 +1,5 @@
 export const QUESTION_LIMIT = 600;
+export const ASK_HISTORY_LIMIT = 3;
 
 export interface Citation {
     href: string;
